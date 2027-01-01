@@ -1,0 +1,4840 @@
+{
+  "join": {
+    "ok": true,
+    "result": {
+      "message": "C8 có khóa mới nên đọc tin mới; AES-GCM từ chối giải mã tin trước Join.",
+      "new_message_receivers": {
+        "C1": {
+          "decrypted": true,
+          "message": "Tin mới sau khi C8 gia nhập",
+          "message_id": 2,
+          "root_epoch": 2,
+          "sender": "C1"
+        },
+        "C2": {
+          "decrypted": true,
+          "message": "Tin mới sau khi C8 gia nhập",
+          "message_id": 2,
+          "root_epoch": 2,
+          "sender": "C1"
+        },
+        "C3": {
+          "decrypted": true,
+          "message": "Tin mới sau khi C8 gia nhập",
+          "message_id": 2,
+          "root_epoch": 2,
+          "sender": "C1"
+        },
+        "C4": {
+          "decrypted": true,
+          "message": "Tin mới sau khi C8 gia nhập",
+          "message_id": 2,
+          "root_epoch": 2,
+          "sender": "C1"
+        },
+        "C5": {
+          "decrypted": true,
+          "message": "Tin mới sau khi C8 gia nhập",
+          "message_id": 2,
+          "root_epoch": 2,
+          "sender": "C1"
+        },
+        "C6": {
+          "decrypted": true,
+          "message": "Tin mới sau khi C8 gia nhập",
+          "message_id": 2,
+          "root_epoch": 2,
+          "sender": "C1"
+        },
+        "C7": {
+          "decrypted": true,
+          "message": "Tin mới sau khi C8 gia nhập",
+          "message_id": 2,
+          "root_epoch": 2,
+          "sender": "C1"
+        },
+        "C8": {
+          "decrypted": true,
+          "message": "Tin mới sau khi C8 gia nhập",
+          "message_id": 2,
+          "root_epoch": 2,
+          "sender": "C1"
+        }
+      },
+      "old_message_attempt": {
+        "decrypted": false,
+        "held_epoch": 2,
+        "packet_epoch": 1,
+        "reason": "AES-GCM authentication failed"
+      },
+      "rekey": {
+        "acknowledgements": {
+          "C1": {
+            "root_epoch": 2,
+            "updated_nodes": [
+              1
+            ]
+          },
+          "C2": {
+            "root_epoch": 2,
+            "updated_nodes": [
+              1
+            ]
+          },
+          "C3": {
+            "root_epoch": 2,
+            "updated_nodes": [
+              1
+            ]
+          },
+          "C4": {
+            "root_epoch": 2,
+            "updated_nodes": [
+              1
+            ]
+          },
+          "C5": {
+            "root_epoch": 2,
+            "updated_nodes": [
+              3,
+              1
+            ]
+          },
+          "C6": {
+            "root_epoch": 2,
+            "updated_nodes": [
+              3,
+              1
+            ]
+          },
+          "C7": {
+            "root_epoch": 2,
+            "updated_nodes": [
+              7,
+              3,
+              1
+            ]
+          },
+          "C8": {
+            "root_epoch": 2,
+            "updated_nodes": [
+              1,
+              3,
+              7
+            ]
+          }
+        },
+        "blocks": [
+          {
+            "ciphertext_and_tag": "hMKpbEXJ0H4KbMDc/W6LpWfNTwcgl4fFiX+P8ldFm4r2P7G4UOmfjasP/M7QSiigRgrorc3jD5xPKvB+6EW2lur5voSAp5Kr8+LIxvJTQE127hEGbvW0eZVWHBrm0MU=",
+            "header": {
+              "rekey_id": 1,
+              "target": 7,
+              "type": "JOIN",
+              "under": 7,
+              "under_epoch": 1
+            },
+            "nonce": "GOALY7g3Yr1H1eDr"
+          },
+          {
+            "ciphertext_and_tag": "d8adNrxvxgT3sKzwlO+3GRvJUWVtoW1OgOLkoQlHJUnNCn4FDvVrC1l2ykN0qwx4bzmaaTY0EAeUDRD4hgYEqZrJrPxzstSLWHTNFVU3qgcNQ9bkS6AIEuQL3ZQdGVM=",
+            "header": {
+              "rekey_id": 1,
+              "target": 3,
+              "type": "JOIN",
+              "under": 3,
+              "under_epoch": 1
+            },
+            "nonce": "6K2nGHu+j0e6PQ4G"
+          },
+          {
+            "ciphertext_and_tag": "LNDtUvqaeyAaK1lkBEHBwOJq8P7NlRFkNnZugvjYHr06DdidR553K9kqovZcn74jb2cgnwmKNx94VkK/Ht3bSQQFg4lmjQv5GPC5ki22sC0y+tDG2QcJrzESlqTgFa0=",
+            "header": {
+              "rekey_id": 1,
+              "target": 1,
+              "type": "JOIN",
+              "under": 1,
+              "under_epoch": 1
+            },
+            "nonce": "UMH7mSJlYBPMuI3d"
+          },
+          {
+            "ciphertext_and_tag": "pcsXWPBH26SRc6ueeUGjS2pq1sUaNAWAujoe8wI0s3DYlD6wHncnW01LtDUS0zhhTXeSLpVySIjeaO1xEArTHQ1ziirIZxH8QpkkiNlwQB1drG/9FLutPeL9S2UrTDt4KnsghLnyUuJ0nXTsyo01Bsv6bcI0kgZWWhN9mTBe6FJCGAzYeU7QVdQhiCg5nFvdx7ix7ImeTNTAOfUrLcacsIYKLg7V27xyW92dVK8zCho+KBOF7syTcv2TxPI3E0AXKmsNKumCXmYgGALMG6EPaJY8996c/uA9KiuCn9huz7Sc+hJEbIdrKCk=",
+            "header": {
+              "rekey_id": 1,
+              "target": 15,
+              "type": "JOIN_BOOTSTRAP",
+              "under": 15,
+              "under_epoch": 2
+            },
+            "nonce": "LPYpvEHh8KE2j4Ue"
+          }
+        ],
+        "bootstrap_blocks": 1,
+        "changed_nodes": [
+          7,
+          3,
+          1,
+          15
+        ],
+        "encrypted_blocks": 4,
+        "group_rekey_blocks": 3,
+        "height": 3,
+        "leave_bound": 6,
+        "member": "C8",
+        "operation": "JOIN",
+        "root_epoch": 2
+      }
+    },
+    "state": {
+      "events": [
+        {
+          "actor": "KEY_SERVER",
+          "at": 1798654251.2490647,
+          "detail": {},
+          "kind": "START",
+          "message": "Socket server sẵn sàng"
+        },
+        {
+          "actor": "C1",
+          "at": 1798654251.3712907,
+          "detail": {},
+          "kind": "START",
+          "message": "Socket server sẵn sàng"
+        },
+        {
+          "actor": "C2",
+          "at": 1798654251.5179403,
+          "detail": {},
+          "kind": "START",
+          "message": "Socket server sẵn sàng"
+        },
+        {
+          "actor": "C3",
+          "at": 1798654251.657964,
+          "detail": {},
+          "kind": "START",
+          "message": "Socket server sẵn sàng"
+        },
+        {
+          "actor": "C4",
+          "at": 1798654251.9514437,
+          "detail": {},
+          "kind": "START",
+          "message": "Socket server sẵn sàng"
+        },
+        {
+          "actor": "C5",
+          "at": 1798654252.2321858,
+          "detail": {},
+          "kind": "START",
+          "message": "Socket server sẵn sàng"
+        },
+        {
+          "actor": "C6",
+          "at": 1798654252.4560392,
+          "detail": {},
+          "kind": "START",
+          "message": "Socket server sẵn sàng"
+        },
+        {
+          "actor": "C7",
+          "at": 1798654252.66563,
+          "detail": {},
+          "kind": "START",
+          "message": "Socket server sẵn sàng"
+        },
+        {
+          "actor": "C8",
+          "at": 1798654252.8084621,
+          "detail": {},
+          "kind": "START",
+          "message": "Socket server sẵn sàng"
+        },
+        {
+          "actor": "C1",
+          "at": 1798654252.847206,
+          "detail": {},
+          "kind": "PROVISION",
+          "message": "Cấp khóa ban đầu qua kênh enrollment local: 4 khóa"
+        },
+        {
+          "actor": "C2",
+          "at": 1798654252.8480146,
+          "detail": {},
+          "kind": "PROVISION",
+          "message": "Cấp khóa ban đầu qua kênh enrollment local: 4 khóa"
+        },
+        {
+          "actor": "C3",
+          "at": 1798654252.8487,
+          "detail": {},
+          "kind": "PROVISION",
+          "message": "Cấp khóa ban đầu qua kênh enrollment local: 4 khóa"
+        },
+        {
+          "actor": "C4",
+          "at": 1798654252.849334,
+          "detail": {},
+          "kind": "PROVISION",
+          "message": "Cấp khóa ban đầu qua kênh enrollment local: 4 khóa"
+        },
+        {
+          "actor": "C5",
+          "at": 1798654252.849959,
+          "detail": {},
+          "kind": "PROVISION",
+          "message": "Cấp khóa ban đầu qua kênh enrollment local: 4 khóa"
+        },
+        {
+          "actor": "C6",
+          "at": 1798654252.8506224,
+          "detail": {},
+          "kind": "PROVISION",
+          "message": "Cấp khóa ban đầu qua kênh enrollment local: 4 khóa"
+        },
+        {
+          "actor": "C7",
+          "at": 1798654252.8512871,
+          "detail": {},
+          "kind": "PROVISION",
+          "message": "Cấp khóa ban đầu qua kênh enrollment local: 4 khóa"
+        },
+        {
+          "actor": "C8",
+          "at": 1798654252.8519368,
+          "detail": {},
+          "kind": "PROVISION",
+          "message": "Cấp khóa ban đầu qua kênh enrollment local: 0 khóa"
+        },
+        {
+          "actor": "KEY_SERVER",
+          "at": 1798654252.8521323,
+          "detail": {},
+          "kind": "INIT",
+          "message": "LKH: capacity N=8, h=3; C1–C7 trong nhóm, C8 chờ Join"
+        },
+        {
+          "actor": "KEY_SERVER",
+          "at": 1798654252.855531,
+          "detail": {
+            "action": "PUBLISH",
+            "allowed": true,
+            "checks": {
+              "action": true,
+              "subject_role": true,
+              "time": true
+            },
+            "rule": "Role == Publisher AND Action == PUBLISH AND 08:00 <= Time <= 18:00",
+            "simulation_time": "10:00",
+            "subject": "C1",
+            "subject_role": "Publisher"
+          },
+          "kind": "ABAC_ALLOW",
+          "message": "C1 Role=Publisher, Action=PUBLISH, Time=10:00: ALLOW"
+        },
+        {
+          "actor": "C1",
+          "at": 1798654252.8577564,
+          "detail": {},
+          "kind": "DECRYPT_OK",
+          "message": "M1: Tin trước khi C8 gia nhập"
+        },
+        {
+          "actor": "C2",
+          "at": 1798654252.8598883,
+          "detail": {},
+          "kind": "DECRYPT_OK",
+          "message": "M1: Tin trước khi C8 gia nhập"
+        },
+        {
+          "actor": "C3",
+          "at": 1798654252.8619595,
+          "detail": {},
+          "kind": "DECRYPT_OK",
+          "message": "M1: Tin trước khi C8 gia nhập"
+        },
+        {
+          "actor": "C4",
+          "at": 1798654252.86462,
+          "detail": {},
+          "kind": "DECRYPT_OK",
+          "message": "M1: Tin trước khi C8 gia nhập"
+        },
+        {
+          "actor": "C5",
+          "at": 1798654252.8678746,
+          "detail": {},
+          "kind": "DECRYPT_OK",
+          "message": "M1: Tin trước khi C8 gia nhập"
+        },
+        {
+          "actor": "C6",
+          "at": 1798654252.8708389,
+          "detail": {},
+          "kind": "DECRYPT_OK",
+          "message": "M1: Tin trước khi C8 gia nhập"
+        },
+        {
+          "actor": "C7",
+          "at": 1798654252.873734,
+          "detail": {},
+          "kind": "DECRYPT_OK",
+          "message": "M1: Tin trước khi C8 gia nhập"
+        },
+        {
+          "actor": "C8",
+          "at": 1798654252.87448,
+          "detail": {},
+          "kind": "GCM_REJECT",
+          "message": "Không giải mã được M1: thiếu/sai root key hoặc gói bị sửa"
+        },
+        {
+          "actor": "KEY_SERVER",
+          "at": 1798654252.8747144,
+          "detail": {},
+          "kind": "MULTICAST",
+          "message": "M1: một ciphertext AES-256-GCM, root epoch=1"
+        },
+        {
+          "actor": "C8",
+          "at": 1798654252.8792415,
+          "detail": {},
+          "kind": "PROVISION",
+          "message": "Cấp khóa ban đầu qua kênh enrollment local: 1 khóa"
+        },
+        {
+          "actor": "KEY_SERVER",
+          "at": 1798654252.8797238,
+          "detail": {
+            "header": {
+              "rekey_id": 1,
+              "target": 7,
+              "type": "JOIN",
+              "under": 7,
+              "under_epoch": 1
+            }
+          },
+          "kind": "REKEY_BLOCK",
+          "message": "JOIN: target K7 được bọc dưới K7 epoch 1"
+        },
+        {
+          "actor": "KEY_SERVER",
+          "at": 1798654252.8797526,
+          "detail": {
+            "header": {
+              "rekey_id": 1,
+              "target": 3,
+              "type": "JOIN",
+              "under": 3,
+              "under_epoch": 1
+            }
+          },
+          "kind": "REKEY_BLOCK",
+          "message": "JOIN: target K3 được bọc dưới K3 epoch 1"
+        },
+        {
+          "actor": "KEY_SERVER",
+          "at": 1798654252.8797603,
+          "detail": {
+            "header": {
+              "rekey_id": 1,
+              "target": 1,
+              "type": "JOIN",
+              "under": 1,
+              "under_epoch": 1
+            }
+          },
+          "kind": "REKEY_BLOCK",
+          "message": "JOIN: target K1 được bọc dưới K1 epoch 1"
+        },
+        {
+          "actor": "KEY_SERVER",
+          "at": 1798654252.879766,
+          "detail": {
+            "header": {
+              "rekey_id": 1,
+              "target": 15,
+              "type": "JOIN_BOOTSTRAP",
+              "under": 15,
+              "under_epoch": 2
+            }
+          },
+          "kind": "REKEY_BLOCK",
+          "message": "JOIN_BOOTSTRAP: target K15 được bọc dưới K15 epoch 2"
+        },
+        {
+          "actor": "C1",
+          "at": 1798654252.880398,
+          "detail": {},
+          "kind": "REKEY_APPLIED",
+          "message": "Giải mã các KEK mới [1]; root epoch=2"
+        },
+        {
+          "actor": "C2",
+          "at": 1798654252.8811896,
+          "detail": {},
+          "kind": "REKEY_APPLIED",
+          "message": "Giải mã các KEK mới [1]; root epoch=2"
+        },
+        {
+          "actor": "C3",
+          "at": 1798654252.8819156,
+          "detail": {},
+          "kind": "REKEY_APPLIED",
+          "message": "Giải mã các KEK mới [1]; root epoch=2"
+        },
+        {
+          "actor": "C4",
+          "at": 1798654252.8826895,
+          "detail": {},
+          "kind": "REKEY_APPLIED",
+          "message": "Giải mã các KEK mới [1]; root epoch=2"
+        },
+        {
+          "actor": "C5",
+          "at": 1798654252.8835442,
+          "detail": {},
+          "kind": "REKEY_APPLIED",
+          "message": "Giải mã các KEK mới [3, 1]; root epoch=2"
+        },
+        {
+          "actor": "C6",
+          "at": 1798654252.8844676,
+          "detail": {},
+          "kind": "REKEY_APPLIED",
+          "message": "Giải mã các KEK mới [3, 1]; root epoch=2"
+        },
+        {
+          "actor": "C7",
+          "at": 1798654252.8862643,
+          "detail": {},
+          "kind": "REKEY_APPLIED",
+          "message": "Giải mã các KEK mới [7, 3, 1]; root epoch=2"
+        },
+        {
+          "actor": "C8",
+          "at": 1798654252.8894017,
+          "detail": {},
+          "kind": "REKEY_APPLIED",
+          "message": "Giải mã các KEK mới [1, 3, 7]; root epoch=2"
+        },
+        {
+          "actor": "KEY_SERVER",
+          "at": 1798654252.8899353,
+          "detail": {
+            "changed_nodes": [
+              7,
+              3,
+              1,
+              15
+            ],
+            "encrypted_blocks": 4
+          },
+          "kind": "JOIN_REKEY",
+          "message": "C8: 3 rekey blocks + 1 bootstrap; root epoch=2"
+        },
+        {
+          "actor": "C8",
+          "at": 1798654252.891518,
+          "detail": {},
+          "kind": "GCM_REJECT",
+          "message": "Không giải mã được M1: thiếu/sai root key hoặc gói bị sửa"
+        },
+        {
+          "actor": "KEY_SERVER",
+          "at": 1798654252.8936236,
+          "detail": {
+            "action": "PUBLISH",
+            "allowed": true,
+            "checks": {
+              "action": true,
+              "subject_role": true,
+              "time": true
+            },
+            "rule": "Role == Publisher AND Action == PUBLISH AND 08:00 <= Time <= 18:00",
+            "simulation_time": "10:00",
+            "subject": "C1",
+            "subject_role": "Publisher"
+          },
+          "kind": "ABAC_ALLOW",
+          "message": "C1 Role=Publisher, Action=PUBLISH, Time=10:00: ALLOW"
+        },
+        {
+          "actor": "C1",
+          "at": 1798654252.8949149,
+          "detail": {},
+          "kind": "DECRYPT_OK",
+          "message": "M2: Tin mới sau khi C8 gia nhập"
+        },
+        {
+          "actor": "C2",
+          "at": 1798654252.8962445,
+          "detail": {},
+          "kind": "DECRYPT_OK",
+          "message": "M2: Tin mới sau khi C8 gia nhập"
+        },
+        {
+          "actor": "C3",
+          "at": 1798654252.8983905,
+          "detail": {},
+          "kind": "DECRYPT_OK",
+          "message": "M2: Tin mới sau khi C8 gia nhập"
+        },
+        {
+          "actor": "C4",
+          "at": 1798654252.903175,
+          "detail": {},
+          "kind": "DECRYPT_OK",
+          "message": "M2: Tin mới sau khi C8 gia nhập"
+        },
+        {
+          "actor": "C5",
+          "at": 1798654252.9050384,
+          "detail": {},
+          "kind": "DECRYPT_OK",
+          "message": "M2: Tin mới sau khi C8 gia nhập"
+        },
+        {
+          "actor": "C6",
+          "at": 1798654252.9075942,
+          "detail": {},
+          "kind": "DECRYPT_OK",
+          "message": "M2: Tin mới sau khi C8 gia nhập"
+        },
+        {
+          "actor": "C7",
+          "at": 1798654252.9099126,
+          "detail": {},
+          "kind": "DECRYPT_OK",
+          "message": "M2: Tin mới sau khi C8 gia nhập"
+        },
+        {
+          "actor": "C8",
+          "at": 1798654252.910675,
+          "detail": {},
+          "kind": "DECRYPT_OK",
+          "message": "M2: Tin mới sau khi C8 gia nhập"
+        },
+        {
+          "actor": "KEY_SERVER",
+          "at": 1798654252.9108655,
+          "detail": {},
+          "kind": "MULTICAST",
+          "message": "M2: một ciphertext AES-256-GCM, root epoch=2"
+        }
+      ],
+      "group": {
+        "abac": {
+          "action": "PUBLISH",
+          "allowed": true,
+          "checks": {
+            "action": true,
+            "subject_role": true,
+            "time": true
+          },
+          "rule": "Role == Publisher AND Action == PUBLISH AND 08:00 <= Time <= 18:00",
+          "simulation_time": "10:00",
+          "subject": "C1",
+          "subject_role": "Publisher"
+        },
+        "last_rekey": {
+          "acknowledgements": {
+            "C1": {
+              "root_epoch": 2,
+              "updated_nodes": [
+                1
+              ]
+            },
+            "C2": {
+              "root_epoch": 2,
+              "updated_nodes": [
+                1
+              ]
+            },
+            "C3": {
+              "root_epoch": 2,
+              "updated_nodes": [
+                1
+              ]
+            },
+            "C4": {
+              "root_epoch": 2,
+              "updated_nodes": [
+                1
+              ]
+            },
+            "C5": {
+              "root_epoch": 2,
+              "updated_nodes": [
+                3,
+                1
+              ]
+            },
+            "C6": {
+              "root_epoch": 2,
+              "updated_nodes": [
+                3,
+                1
+              ]
+            },
+            "C7": {
+              "root_epoch": 2,
+              "updated_nodes": [
+                7,
+                3,
+                1
+              ]
+            },
+            "C8": {
+              "root_epoch": 2,
+              "updated_nodes": [
+                1,
+                3,
+                7
+              ]
+            }
+          },
+          "blocks": [
+            {
+              "ciphertext_and_tag": "hMKpbEXJ0H4KbMDc/W6LpWfNTwcgl4fFiX+P8ldFm4r2P7G4UOmfjasP/M7QSiigRgrorc3jD5xPKvB+6EW2lur5voSAp5Kr8+LIxvJTQE127hEGbvW0eZVWHBrm0MU=",
+              "header": {
+                "rekey_id": 1,
+                "target": 7,
+                "type": "JOIN",
+                "under": 7,
+                "under_epoch": 1
+              },
+              "nonce": "GOALY7g3Yr1H1eDr"
+            },
+            {
+              "ciphertext_and_tag": "d8adNrxvxgT3sKzwlO+3GRvJUWVtoW1OgOLkoQlHJUnNCn4FDvVrC1l2ykN0qwx4bzmaaTY0EAeUDRD4hgYEqZrJrPxzstSLWHTNFVU3qgcNQ9bkS6AIEuQL3ZQdGVM=",
+              "header": {
+                "rekey_id": 1,
+                "target": 3,
+                "type": "JOIN",
+                "under": 3,
+                "under_epoch": 1
+              },
+              "nonce": "6K2nGHu+j0e6PQ4G"
+            },
+            {
+              "ciphertext_and_tag": "LNDtUvqaeyAaK1lkBEHBwOJq8P7NlRFkNnZugvjYHr06DdidR553K9kqovZcn74jb2cgnwmKNx94VkK/Ht3bSQQFg4lmjQv5GPC5ki22sC0y+tDG2QcJrzESlqTgFa0=",
+              "header": {
+                "rekey_id": 1,
+                "target": 1,
+                "type": "JOIN",
+                "under": 1,
+                "under_epoch": 1
+              },
+              "nonce": "UMH7mSJlYBPMuI3d"
+            },
+            {
+              "ciphertext_and_tag": "pcsXWPBH26SRc6ueeUGjS2pq1sUaNAWAujoe8wI0s3DYlD6wHncnW01LtDUS0zhhTXeSLpVySIjeaO1xEArTHQ1ziirIZxH8QpkkiNlwQB1drG/9FLutPeL9S2UrTDt4KnsghLnyUuJ0nXTsyo01Bsv6bcI0kgZWWhN9mTBe6FJCGAzYeU7QVdQhiCg5nFvdx7ix7ImeTNTAOfUrLcacsIYKLg7V27xyW92dVK8zCho+KBOF7syTcv2TxPI3E0AXKmsNKumCXmYgGALMG6EPaJY8996c/uA9KiuCn9huz7Sc+hJEbIdrKCk=",
+              "header": {
+                "rekey_id": 1,
+                "target": 15,
+                "type": "JOIN_BOOTSTRAP",
+                "under": 15,
+                "under_epoch": 2
+              },
+              "nonce": "LPYpvEHh8KE2j4Ue"
+            }
+          ],
+          "bootstrap_blocks": 1,
+          "changed_nodes": [
+            7,
+            3,
+            1,
+            15
+          ],
+          "encrypted_blocks": 4,
+          "group_rekey_blocks": 3,
+          "height": 3,
+          "leave_bound": 6,
+          "member": "C8",
+          "operation": "JOIN",
+          "root_epoch": 2
+        },
+        "members": [
+          "C1",
+          "C2",
+          "C3",
+          "C4",
+          "C5",
+          "C6",
+          "C7",
+          "C8"
+        ],
+        "root_epoch": 2
+      },
+      "links": [],
+      "nodes": [
+        {
+          "detail": {
+            "abac": {
+              "action": "PUBLISH",
+              "allowed": true,
+              "checks": {
+                "action": true,
+                "subject_role": true,
+                "time": true
+              },
+              "rule": "Role == Publisher AND Action == PUBLISH AND 08:00 <= Time <= 18:00",
+              "simulation_time": "10:00",
+              "subject": "C1",
+              "subject_role": "Publisher"
+            },
+            "capacity": 8,
+            "height": 3,
+            "initialized": true,
+            "last_packet": {
+              "ciphertext_and_tag": "OOC3oA8c/34HrHsKaNIPkAhS6jJXatGAlHjY4wHVXpEPJMnM4AUy990uib7TZZAVIkwBkzbDlIgnDLOne+5HLwohvr9JxsDM6Kuq",
+              "header": {
+                "algorithm": "AES-256-GCM",
+                "message_id": 2,
+                "root_epoch": 2,
+                "sender": "C1",
+                "type": "MULTICAST"
+              },
+              "nonce": "idcLxHZ/4Is7/PCD"
+            },
+            "last_rekey": {
+              "acknowledgements": {
+                "C1": {
+                  "root_epoch": 2,
+                  "updated_nodes": [
+                    1
+                  ]
+                },
+                "C2": {
+                  "root_epoch": 2,
+                  "updated_nodes": [
+                    1
+                  ]
+                },
+                "C3": {
+                  "root_epoch": 2,
+                  "updated_nodes": [
+                    1
+                  ]
+                },
+                "C4": {
+                  "root_epoch": 2,
+                  "updated_nodes": [
+                    1
+                  ]
+                },
+                "C5": {
+                  "root_epoch": 2,
+                  "updated_nodes": [
+                    3,
+                    1
+                  ]
+                },
+                "C6": {
+                  "root_epoch": 2,
+                  "updated_nodes": [
+                    3,
+                    1
+                  ]
+                },
+                "C7": {
+                  "root_epoch": 2,
+                  "updated_nodes": [
+                    7,
+                    3,
+                    1
+                  ]
+                },
+                "C8": {
+                  "root_epoch": 2,
+                  "updated_nodes": [
+                    1,
+                    3,
+                    7
+                  ]
+                }
+              },
+              "blocks": [
+                {
+                  "ciphertext_and_tag": "hMKpbEXJ0H4KbMDc/W6LpWfNTwcgl4fFiX+P8ldFm4r2P7G4UOmfjasP/M7QSiigRgrorc3jD5xPKvB+6EW2lur5voSAp5Kr8+LIxvJTQE127hEGbvW0eZVWHBrm0MU=",
+                  "header": {
+                    "rekey_id": 1,
+                    "target": 7,
+                    "type": "JOIN",
+                    "under": 7,
+                    "under_epoch": 1
+                  },
+                  "nonce": "GOALY7g3Yr1H1eDr"
+                },
+                {
+                  "ciphertext_and_tag": "d8adNrxvxgT3sKzwlO+3GRvJUWVtoW1OgOLkoQlHJUnNCn4FDvVrC1l2ykN0qwx4bzmaaTY0EAeUDRD4hgYEqZrJrPxzstSLWHTNFVU3qgcNQ9bkS6AIEuQL3ZQdGVM=",
+                  "header": {
+                    "rekey_id": 1,
+                    "target": 3,
+                    "type": "JOIN",
+                    "under": 3,
+                    "under_epoch": 1
+                  },
+                  "nonce": "6K2nGHu+j0e6PQ4G"
+                },
+                {
+                  "ciphertext_and_tag": "LNDtUvqaeyAaK1lkBEHBwOJq8P7NlRFkNnZugvjYHr06DdidR553K9kqovZcn74jb2cgnwmKNx94VkK/Ht3bSQQFg4lmjQv5GPC5ki22sC0y+tDG2QcJrzESlqTgFa0=",
+                  "header": {
+                    "rekey_id": 1,
+                    "target": 1,
+                    "type": "JOIN",
+                    "under": 1,
+                    "under_epoch": 1
+                  },
+                  "nonce": "UMH7mSJlYBPMuI3d"
+                },
+                {
+                  "ciphertext_and_tag": "pcsXWPBH26SRc6ueeUGjS2pq1sUaNAWAujoe8wI0s3DYlD6wHncnW01LtDUS0zhhTXeSLpVySIjeaO1xEArTHQ1ziirIZxH8QpkkiNlwQB1drG/9FLutPeL9S2UrTDt4KnsghLnyUuJ0nXTsyo01Bsv6bcI0kgZWWhN9mTBe6FJCGAzYeU7QVdQhiCg5nFvdx7ix7ImeTNTAOfUrLcacsIYKLg7V27xyW92dVK8zCho+KBOF7syTcv2TxPI3E0AXKmsNKumCXmYgGALMG6EPaJY8996c/uA9KiuCn9huz7Sc+hJEbIdrKCk=",
+                  "header": {
+                    "rekey_id": 1,
+                    "target": 15,
+                    "type": "JOIN_BOOTSTRAP",
+                    "under": 15,
+                    "under_epoch": 2
+                  },
+                  "nonce": "LPYpvEHh8KE2j4Ue"
+                }
+              ],
+              "bootstrap_blocks": 1,
+              "changed_nodes": [
+                7,
+                3,
+                1,
+                15
+              ],
+              "encrypted_blocks": 4,
+              "group_rekey_blocks": 3,
+              "height": 3,
+              "leave_bound": 6,
+              "member": "C8",
+              "operation": "JOIN",
+              "root_epoch": 2
+            },
+            "members": [
+              "C1",
+              "C2",
+              "C3",
+              "C4",
+              "C5",
+              "C6",
+              "C7",
+              "C8"
+            ],
+            "packet_count": 2,
+            "role": "Key Server",
+            "root_epoch": 2,
+            "root_fingerprint": "7adf456c4b72",
+            "tree": [
+              {
+                "active": true,
+                "changed": true,
+                "epoch": 2,
+                "fingerprint": "7adf456c4b72",
+                "id": 1,
+                "label": "K_root",
+                "member": null
+              },
+              {
+                "active": true,
+                "changed": false,
+                "epoch": 1,
+                "fingerprint": "08f90c60c22d",
+                "id": 2,
+                "label": "K2",
+                "member": null
+              },
+              {
+                "active": true,
+                "changed": true,
+                "epoch": 2,
+                "fingerprint": "d225fb6692f9",
+                "id": 3,
+                "label": "K3",
+                "member": null
+              },
+              {
+                "active": true,
+                "changed": false,
+                "epoch": 1,
+                "fingerprint": "303e0edc424d",
+                "id": 4,
+                "label": "K4",
+                "member": null
+              },
+              {
+                "active": true,
+                "changed": false,
+                "epoch": 1,
+                "fingerprint": "1907f7d37bcc",
+                "id": 5,
+                "label": "K5",
+                "member": null
+              },
+              {
+                "active": true,
+                "changed": false,
+                "epoch": 1,
+                "fingerprint": "54293388246c",
+                "id": 6,
+                "label": "K6",
+                "member": null
+              },
+              {
+                "active": true,
+                "changed": true,
+                "epoch": 2,
+                "fingerprint": "201da7245833",
+                "id": 7,
+                "label": "K7",
+                "member": null
+              },
+              {
+                "active": true,
+                "changed": false,
+                "epoch": 1,
+                "fingerprint": "7c04bbfdf86d",
+                "id": 8,
+                "label": "K8",
+                "member": "C1"
+              },
+              {
+                "active": true,
+                "changed": false,
+                "epoch": 1,
+                "fingerprint": "6c0f056fc8d7",
+                "id": 9,
+                "label": "K9",
+                "member": "C2"
+              },
+              {
+                "active": true,
+                "changed": false,
+                "epoch": 1,
+                "fingerprint": "477057ad2df7",
+                "id": 10,
+                "label": "K10",
+                "member": "C3"
+              },
+              {
+                "active": true,
+                "changed": false,
+                "epoch": 1,
+                "fingerprint": "c6814c8f1dcd",
+                "id": 11,
+                "label": "K11",
+                "member": "C4"
+              },
+              {
+                "active": true,
+                "changed": false,
+                "epoch": 1,
+                "fingerprint": "3e669a6e7541",
+                "id": 12,
+                "label": "K12",
+                "member": "C5"
+              },
+              {
+                "active": true,
+                "changed": false,
+                "epoch": 1,
+                "fingerprint": "c3f340e34759",
+                "id": 13,
+                "label": "K13",
+                "member": "C6"
+              },
+              {
+                "active": true,
+                "changed": false,
+                "epoch": 1,
+                "fingerprint": "558b8cd953ac",
+                "id": 14,
+                "label": "K14",
+                "member": "C7"
+              },
+              {
+                "active": true,
+                "changed": true,
+                "epoch": 2,
+                "fingerprint": "d1ea6d3b354a",
+                "id": 15,
+                "label": "K15",
+                "member": "C8"
+              }
+            ]
+          },
+          "id": "KEY_SERVER",
+          "label": "KEY_SERVER",
+          "online": true
+        },
+        {
+          "detail": {
+            "key_count": 4,
+            "keys": [
+              {
+                "epoch": 2,
+                "fingerprint": "7adf456c4b72",
+                "node_id": 1
+              },
+              {
+                "epoch": 1,
+                "fingerprint": "08f90c60c22d",
+                "node_id": 2
+              },
+              {
+                "epoch": 1,
+                "fingerprint": "303e0edc424d",
+                "node_id": 4
+              },
+              {
+                "epoch": 1,
+                "fingerprint": "7c04bbfdf86d",
+                "node_id": 8
+              }
+            ],
+            "leaf_id": 8,
+            "member_active": true,
+            "received": [
+              {
+                "decrypted": true,
+                "message": "Tin trước khi C8 gia nhập",
+                "message_id": 1,
+                "root_epoch": 1,
+                "sender": "C1"
+              },
+              {
+                "decrypted": true,
+                "message": "Tin mới sau khi C8 gia nhập",
+                "message_id": 2,
+                "root_epoch": 2,
+                "sender": "C1"
+              }
+            ],
+            "rejected": 0,
+            "role": "Publisher",
+            "root_epoch": 2,
+            "root_fingerprint": "7adf456c4b72"
+          },
+          "id": "C1",
+          "label": "C1",
+          "online": true
+        },
+        {
+          "detail": {
+            "key_count": 4,
+            "keys": [
+              {
+                "epoch": 2,
+                "fingerprint": "7adf456c4b72",
+                "node_id": 1
+              },
+              {
+                "epoch": 1,
+                "fingerprint": "08f90c60c22d",
+                "node_id": 2
+              },
+              {
+                "epoch": 1,
+                "fingerprint": "303e0edc424d",
+                "node_id": 4
+              },
+              {
+                "epoch": 1,
+                "fingerprint": "6c0f056fc8d7",
+                "node_id": 9
+              }
+            ],
+            "leaf_id": 9,
+            "member_active": true,
+            "received": [
+              {
+                "decrypted": true,
+                "message": "Tin trước khi C8 gia nhập",
+                "message_id": 1,
+                "root_epoch": 1,
+                "sender": "C1"
+              },
+              {
+                "decrypted": true,
+                "message": "Tin mới sau khi C8 gia nhập",
+                "message_id": 2,
+                "root_epoch": 2,
+                "sender": "C1"
+              }
+            ],
+            "rejected": 0,
+            "role": "Subscriber",
+            "root_epoch": 2,
+            "root_fingerprint": "7adf456c4b72"
+          },
+          "id": "C2",
+          "label": "C2",
+          "online": true
+        },
+        {
+          "detail": {
+            "key_count": 4,
+            "keys": [
+              {
+                "epoch": 2,
+                "fingerprint": "7adf456c4b72",
+                "node_id": 1
+              },
+              {
+                "epoch": 1,
+                "fingerprint": "08f90c60c22d",
+                "node_id": 2
+              },
+              {
+                "epoch": 1,
+                "fingerprint": "1907f7d37bcc",
+                "node_id": 5
+              },
+              {
+                "epoch": 1,
+                "fingerprint": "477057ad2df7",
+                "node_id": 10
+              }
+            ],
+            "leaf_id": 10,
+            "member_active": true,
+            "received": [
+              {
+                "decrypted": true,
+                "message": "Tin trước khi C8 gia nhập",
+                "message_id": 1,
+                "root_epoch": 1,
+                "sender": "C1"
+              },
+              {
+                "decrypted": true,
+                "message": "Tin mới sau khi C8 gia nhập",
+                "message_id": 2,
+                "root_epoch": 2,
+                "sender": "C1"
+              }
+            ],
+            "rejected": 0,
+            "role": "Subscriber",
+            "root_epoch": 2,
+            "root_fingerprint": "7adf456c4b72"
+          },
+          "id": "C3",
+          "label": "C3",
+          "online": true
+        },
+        {
+          "detail": {
+            "key_count": 4,
+            "keys": [
+              {
+                "epoch": 2,
+                "fingerprint": "7adf456c4b72",
+                "node_id": 1
+              },
+              {
+                "epoch": 1,
+                "fingerprint": "08f90c60c22d",
+                "node_id": 2
+              },
+              {
+                "epoch": 1,
+                "fingerprint": "1907f7d37bcc",
+                "node_id": 5
+              },
+              {
+                "epoch": 1,
+                "fingerprint": "c6814c8f1dcd",
+                "node_id": 11
+              }
+            ],
+            "leaf_id": 11,
+            "member_active": true,
+            "received": [
+              {
+                "decrypted": true,
+                "message": "Tin trước khi C8 gia nhập",
+                "message_id": 1,
+                "root_epoch": 1,
+                "sender": "C1"
+              },
+              {
+                "decrypted": true,
+                "message": "Tin mới sau khi C8 gia nhập",
+                "message_id": 2,
+                "root_epoch": 2,
+                "sender": "C1"
+              }
+            ],
+            "rejected": 0,
+            "role": "Subscriber",
+            "root_epoch": 2,
+            "root_fingerprint": "7adf456c4b72"
+          },
+          "id": "C4",
+          "label": "C4",
+          "online": true
+        },
+        {
+          "detail": {
+            "key_count": 4,
+            "keys": [
+              {
+                "epoch": 2,
+                "fingerprint": "7adf456c4b72",
+                "node_id": 1
+              },
+              {
+                "epoch": 2,
+                "fingerprint": "d225fb6692f9",
+                "node_id": 3
+              },
+              {
+                "epoch": 1,
+                "fingerprint": "54293388246c",
+                "node_id": 6
+              },
+              {
+                "epoch": 1,
+                "fingerprint": "3e669a6e7541",
+                "node_id": 12
+              }
+            ],
+            "leaf_id": 12,
+            "member_active": true,
+            "received": [
+              {
+                "decrypted": true,
+                "message": "Tin trước khi C8 gia nhập",
+                "message_id": 1,
+                "root_epoch": 1,
+                "sender": "C1"
+              },
+              {
+                "decrypted": true,
+                "message": "Tin mới sau khi C8 gia nhập",
+                "message_id": 2,
+                "root_epoch": 2,
+                "sender": "C1"
+              }
+            ],
+            "rejected": 0,
+            "role": "Subscriber",
+            "root_epoch": 2,
+            "root_fingerprint": "7adf456c4b72"
+          },
+          "id": "C5",
+          "label": "C5",
+          "online": true
+        },
+        {
+          "detail": {
+            "key_count": 4,
+            "keys": [
+              {
+                "epoch": 2,
+                "fingerprint": "7adf456c4b72",
+                "node_id": 1
+              },
+              {
+                "epoch": 2,
+                "fingerprint": "d225fb6692f9",
+                "node_id": 3
+              },
+              {
+                "epoch": 1,
+                "fingerprint": "54293388246c",
+                "node_id": 6
+              },
+              {
+                "epoch": 1,
+                "fingerprint": "c3f340e34759",
+                "node_id": 13
+              }
+            ],
+            "leaf_id": 13,
+            "member_active": true,
+            "received": [
+              {
+                "decrypted": true,
+                "message": "Tin trước khi C8 gia nhập",
+                "message_id": 1,
+                "root_epoch": 1,
+                "sender": "C1"
+              },
+              {
+                "decrypted": true,
+                "message": "Tin mới sau khi C8 gia nhập",
+                "message_id": 2,
+                "root_epoch": 2,
+                "sender": "C1"
+              }
+            ],
+            "rejected": 0,
+            "role": "Subscriber",
+            "root_epoch": 2,
+            "root_fingerprint": "7adf456c4b72"
+          },
+          "id": "C6",
+          "label": "C6",
+          "online": true
+        },
+        {
+          "detail": {
+            "key_count": 4,
+            "keys": [
+              {
+                "epoch": 2,
+                "fingerprint": "7adf456c4b72",
+                "node_id": 1
+              },
+              {
+                "epoch": 2,
+                "fingerprint": "d225fb6692f9",
+                "node_id": 3
+              },
+              {
+                "epoch": 2,
+                "fingerprint": "201da7245833",
+                "node_id": 7
+              },
+              {
+                "epoch": 1,
+                "fingerprint": "558b8cd953ac",
+                "node_id": 14
+              }
+            ],
+            "leaf_id": 14,
+            "member_active": true,
+            "received": [
+              {
+                "decrypted": true,
+                "message": "Tin trước khi C8 gia nhập",
+                "message_id": 1,
+                "root_epoch": 1,
+                "sender": "C1"
+              },
+              {
+                "decrypted": true,
+                "message": "Tin mới sau khi C8 gia nhập",
+                "message_id": 2,
+                "root_epoch": 2,
+                "sender": "C1"
+              }
+            ],
+            "rejected": 0,
+            "role": "Subscriber",
+            "root_epoch": 2,
+            "root_fingerprint": "7adf456c4b72"
+          },
+          "id": "C7",
+          "label": "C7",
+          "online": true
+        },
+        {
+          "detail": {
+            "key_count": 4,
+            "keys": [
+              {
+                "epoch": 2,
+                "fingerprint": "7adf456c4b72",
+                "node_id": 1
+              },
+              {
+                "epoch": 2,
+                "fingerprint": "d225fb6692f9",
+                "node_id": 3
+              },
+              {
+                "epoch": 2,
+                "fingerprint": "201da7245833",
+                "node_id": 7
+              },
+              {
+                "epoch": 2,
+                "fingerprint": "d1ea6d3b354a",
+                "node_id": 15
+              }
+            ],
+            "leaf_id": 15,
+            "member_active": true,
+            "received": [
+              {
+                "decrypted": true,
+                "message": "Tin mới sau khi C8 gia nhập",
+                "message_id": 2,
+                "root_epoch": 2,
+                "sender": "C1"
+              }
+            ],
+            "rejected": 2,
+            "role": "Subscriber",
+            "root_epoch": 2,
+            "root_fingerprint": "7adf456c4b72"
+          },
+          "id": "C8",
+          "label": "C8",
+          "online": true
+        }
+      ],
+      "result": {
+        "message": "C8 có khóa mới nên đọc tin mới; AES-GCM từ chối giải mã tin trước Join.",
+        "new_message_receivers": {
+          "C1": {
+            "decrypted": true,
+            "message": "Tin mới sau khi C8 gia nhập",
+            "message_id": 2,
+            "root_epoch": 2,
+            "sender": "C1"
+          },
+          "C2": {
+            "decrypted": true,
+            "message": "Tin mới sau khi C8 gia nhập",
+            "message_id": 2,
+            "root_epoch": 2,
+            "sender": "C1"
+          },
+          "C3": {
+            "decrypted": true,
+            "message": "Tin mới sau khi C8 gia nhập",
+            "message_id": 2,
+            "root_epoch": 2,
+            "sender": "C1"
+          },
+          "C4": {
+            "decrypted": true,
+            "message": "Tin mới sau khi C8 gia nhập",
+            "message_id": 2,
+            "root_epoch": 2,
+            "sender": "C1"
+          },
+          "C5": {
+            "decrypted": true,
+            "message": "Tin mới sau khi C8 gia nhập",
+            "message_id": 2,
+            "root_epoch": 2,
+            "sender": "C1"
+          },
+          "C6": {
+            "decrypted": true,
+            "message": "Tin mới sau khi C8 gia nhập",
+            "message_id": 2,
+            "root_epoch": 2,
+            "sender": "C1"
+          },
+          "C7": {
+            "decrypted": true,
+            "message": "Tin mới sau khi C8 gia nhập",
+            "message_id": 2,
+            "root_epoch": 2,
+            "sender": "C1"
+          },
+          "C8": {
+            "decrypted": true,
+            "message": "Tin mới sau khi C8 gia nhập",
+            "message_id": 2,
+            "root_epoch": 2,
+            "sender": "C1"
+          }
+        },
+        "old_message_attempt": {
+          "decrypted": false,
+          "held_epoch": 2,
+          "packet_epoch": 1,
+          "reason": "AES-GCM authentication failed"
+        },
+        "rekey": {
+          "acknowledgements": {
+            "C1": {
+              "root_epoch": 2,
+              "updated_nodes": [
+                1
+              ]
+            },
+            "C2": {
+              "root_epoch": 2,
+              "updated_nodes": [
+                1
+              ]
+            },
+            "C3": {
+              "root_epoch": 2,
+              "updated_nodes": [
+                1
+              ]
+            },
+            "C4": {
+              "root_epoch": 2,
+              "updated_nodes": [
+                1
+              ]
+            },
+            "C5": {
+              "root_epoch": 2,
+              "updated_nodes": [
+                3,
+                1
+              ]
+            },
+            "C6": {
+              "root_epoch": 2,
+              "updated_nodes": [
+                3,
+                1
+              ]
+            },
+            "C7": {
+              "root_epoch": 2,
+              "updated_nodes": [
+                7,
+                3,
+                1
+              ]
+            },
+            "C8": {
+              "root_epoch": 2,
+              "updated_nodes": [
+                1,
+                3,
+                7
+              ]
+            }
+          },
+          "blocks": [
+            {
+              "ciphertext_and_tag": "hMKpbEXJ0H4KbMDc/W6LpWfNTwcgl4fFiX+P8ldFm4r2P7G4UOmfjasP/M7QSiigRgrorc3jD5xPKvB+6EW2lur5voSAp5Kr8+LIxvJTQE127hEGbvW0eZVWHBrm0MU=",
+              "header": {
+                "rekey_id": 1,
+                "target": 7,
+                "type": "JOIN",
+                "under": 7,
+                "under_epoch": 1
+              },
+              "nonce": "GOALY7g3Yr1H1eDr"
+            },
+            {
+              "ciphertext_and_tag": "d8adNrxvxgT3sKzwlO+3GRvJUWVtoW1OgOLkoQlHJUnNCn4FDvVrC1l2ykN0qwx4bzmaaTY0EAeUDRD4hgYEqZrJrPxzstSLWHTNFVU3qgcNQ9bkS6AIEuQL3ZQdGVM=",
+              "header": {
+                "rekey_id": 1,
+                "target": 3,
+                "type": "JOIN",
+                "under": 3,
+                "under_epoch": 1
+              },
+              "nonce": "6K2nGHu+j0e6PQ4G"
+            },
+            {
+              "ciphertext_and_tag": "LNDtUvqaeyAaK1lkBEHBwOJq8P7NlRFkNnZugvjYHr06DdidR553K9kqovZcn74jb2cgnwmKNx94VkK/Ht3bSQQFg4lmjQv5GPC5ki22sC0y+tDG2QcJrzESlqTgFa0=",
+              "header": {
+                "rekey_id": 1,
+                "target": 1,
+                "type": "JOIN",
+                "under": 1,
+                "under_epoch": 1
+              },
+              "nonce": "UMH7mSJlYBPMuI3d"
+            },
+            {
+              "ciphertext_and_tag": "pcsXWPBH26SRc6ueeUGjS2pq1sUaNAWAujoe8wI0s3DYlD6wHncnW01LtDUS0zhhTXeSLpVySIjeaO1xEArTHQ1ziirIZxH8QpkkiNlwQB1drG/9FLutPeL9S2UrTDt4KnsghLnyUuJ0nXTsyo01Bsv6bcI0kgZWWhN9mTBe6FJCGAzYeU7QVdQhiCg5nFvdx7ix7ImeTNTAOfUrLcacsIYKLg7V27xyW92dVK8zCho+KBOF7syTcv2TxPI3E0AXKmsNKumCXmYgGALMG6EPaJY8996c/uA9KiuCn9huz7Sc+hJEbIdrKCk=",
+              "header": {
+                "rekey_id": 1,
+                "target": 15,
+                "type": "JOIN_BOOTSTRAP",
+                "under": 15,
+                "under_epoch": 2
+              },
+              "nonce": "LPYpvEHh8KE2j4Ue"
+            }
+          ],
+          "bootstrap_blocks": 1,
+          "changed_nodes": [
+            7,
+            3,
+            1,
+            15
+          ],
+          "encrypted_blocks": 4,
+          "group_rekey_blocks": 3,
+          "height": 3,
+          "leave_bound": 6,
+          "member": "C8",
+          "operation": "JOIN",
+          "root_epoch": 2
+        }
+      },
+      "tree": [
+        {
+          "active": true,
+          "changed": true,
+          "epoch": 2,
+          "fingerprint": "7adf456c4b72",
+          "id": 1,
+          "label": "K_root",
+          "member": null
+        },
+        {
+          "active": true,
+          "changed": false,
+          "epoch": 1,
+          "fingerprint": "08f90c60c22d",
+          "id": 2,
+          "label": "K2",
+          "member": null
+        },
+        {
+          "active": true,
+          "changed": true,
+          "epoch": 2,
+          "fingerprint": "d225fb6692f9",
+          "id": 3,
+          "label": "K3",
+          "member": null
+        },
+        {
+          "active": true,
+          "changed": false,
+          "epoch": 1,
+          "fingerprint": "303e0edc424d",
+          "id": 4,
+          "label": "K4",
+          "member": null
+        },
+        {
+          "active": true,
+          "changed": false,
+          "epoch": 1,
+          "fingerprint": "1907f7d37bcc",
+          "id": 5,
+          "label": "K5",
+          "member": null
+        },
+        {
+          "active": true,
+          "changed": false,
+          "epoch": 1,
+          "fingerprint": "54293388246c",
+          "id": 6,
+          "label": "K6",
+          "member": null
+        },
+        {
+          "active": true,
+          "changed": true,
+          "epoch": 2,
+          "fingerprint": "201da7245833",
+          "id": 7,
+          "label": "K7",
+          "member": null
+        },
+        {
+          "active": true,
+          "changed": false,
+          "epoch": 1,
+          "fingerprint": "7c04bbfdf86d",
+          "id": 8,
+          "label": "K8",
+          "member": "C1"
+        },
+        {
+          "active": true,
+          "changed": false,
+          "epoch": 1,
+          "fingerprint": "6c0f056fc8d7",
+          "id": 9,
+          "label": "K9",
+          "member": "C2"
+        },
+        {
+          "active": true,
+          "changed": false,
+          "epoch": 1,
+          "fingerprint": "477057ad2df7",
+          "id": 10,
+          "label": "K10",
+          "member": "C3"
+        },
+        {
+          "active": true,
+          "changed": false,
+          "epoch": 1,
+          "fingerprint": "c6814c8f1dcd",
+          "id": 11,
+          "label": "K11",
+          "member": "C4"
+        },
+        {
+          "active": true,
+          "changed": false,
+          "epoch": 1,
+          "fingerprint": "3e669a6e7541",
+          "id": 12,
+          "label": "K12",
+          "member": "C5"
+        },
+        {
+          "active": true,
+          "changed": false,
+          "epoch": 1,
+          "fingerprint": "c3f340e34759",
+          "id": 13,
+          "label": "K13",
+          "member": "C6"
+        },
+        {
+          "active": true,
+          "changed": false,
+          "epoch": 1,
+          "fingerprint": "558b8cd953ac",
+          "id": 14,
+          "label": "K14",
+          "member": "C7"
+        },
+        {
+          "active": true,
+          "changed": true,
+          "epoch": 2,
+          "fingerprint": "d1ea6d3b354a",
+          "id": 15,
+          "label": "K15",
+          "member": "C8"
+        }
+      ]
+    }
+  },
+  "leave": {
+    "ok": true,
+    "result": {
+      "departed_attempt": {
+        "decrypted": false,
+        "held_epoch": 2,
+        "packet_epoch": 3,
+        "reason": "AES-GCM authentication failed"
+      },
+      "message": "C7 vẫn giữ khóa cũ nhưng không giải mã được tin mới; các thành viên còn lại giải mã thành công.",
+      "receivers": {
+        "C1": {
+          "decrypted": true,
+          "message": "Tin mới sau khi C7 rời nhóm",
+          "message_id": 2,
+          "root_epoch": 3,
+          "sender": "C1"
+        },
+        "C2": {
+          "decrypted": true,
+          "message": "Tin mới sau khi C7 rời nhóm",
+          "message_id": 2,
+          "root_epoch": 3,
+          "sender": "C1"
+        },
+        "C3": {
+          "decrypted": true,
+          "message": "Tin mới sau khi C7 rời nhóm",
+          "message_id": 2,
+          "root_epoch": 3,
+          "sender": "C1"
+        },
+        "C4": {
+          "decrypted": true,
+          "message": "Tin mới sau khi C7 rời nhóm",
+          "message_id": 2,
+          "root_epoch": 3,
+          "sender": "C1"
+        },
+        "C5": {
+          "decrypted": true,
+          "message": "Tin mới sau khi C7 rời nhóm",
+          "message_id": 2,
+          "root_epoch": 3,
+          "sender": "C1"
+        },
+        "C6": {
+          "decrypted": true,
+          "message": "Tin mới sau khi C7 rời nhóm",
+          "message_id": 2,
+          "root_epoch": 3,
+          "sender": "C1"
+        },
+        "C7": {
+          "decrypted": false,
+          "held_epoch": 2,
+          "packet_epoch": 3,
+          "reason": "AES-GCM authentication failed"
+        },
+        "C8": {
+          "decrypted": true,
+          "message": "Tin mới sau khi C7 rời nhóm",
+          "message_id": 2,
+          "root_epoch": 3,
+          "sender": "C1"
+        }
+      },
+      "rekey": {
+        "acknowledgements": {
+          "C1": {
+            "root_epoch": 3,
+            "updated_nodes": [
+              1
+            ]
+          },
+          "C2": {
+            "root_epoch": 3,
+            "updated_nodes": [
+              1
+            ]
+          },
+          "C3": {
+            "root_epoch": 3,
+            "updated_nodes": [
+              1
+            ]
+          },
+          "C4": {
+            "root_epoch": 3,
+            "updated_nodes": [
+              1
+            ]
+          },
+          "C5": {
+            "root_epoch": 3,
+            "updated_nodes": [
+              3,
+              1
+            ]
+          },
+          "C6": {
+            "root_epoch": 3,
+            "updated_nodes": [
+              3,
+              1
+            ]
+          },
+          "C7": {
+            "root_epoch": 2,
+            "updated_nodes": []
+          },
+          "C8": {
+            "root_epoch": 3,
+            "updated_nodes": [
+              7,
+              3,
+              1
+            ]
+          }
+        },
+        "blocks": [
+          {
+            "ciphertext_and_tag": "2fgIKtbMp7sS02/J0KmS+OxuZ7Vkl6iX07qp0jPBoHYF4/ZlARUMNiMoBOGbSUs1jZsono/hs5RUFstU9ypWoeau5Vdwr24m2lgDKjVd6BBY07Q3kIk9Fqdr6dDTa10=",
+            "header": {
+              "rekey_id": 2,
+              "target": 7,
+              "type": "LEAVE",
+              "under": 15,
+              "under_epoch": 2
+            },
+            "nonce": "FMVD8G6VGcN5L+lR"
+          },
+          {
+            "ciphertext_and_tag": "JcrEn+4rL3+yvBllNNS0eQfZ44gnD1pWdPeJS6sc3B1vtK4zF6oA4saTDiw/yjN2A+OT5MSCOZC1Al3+xjGSLoZKVAR9re51Zg9t9OAArL7xldAAvBwcI0YrDKt9mBw=",
+            "header": {
+              "rekey_id": 2,
+              "target": 3,
+              "type": "LEAVE",
+              "under": 6,
+              "under_epoch": 1
+            },
+            "nonce": "S1JbZ2aWsvQJM6JJ"
+          },
+          {
+            "ciphertext_and_tag": "NX+LrbJY3RAGzNDGDsr4weomm8sDWZIeySqIjKPlVA9isl2yOvDupZ6ajkqjfZwxHv5xdD20wRHIKeU4L88FPiWO2N763EfHTYuUUxiplHwu78rlvlDCmjHjjxonQCg=",
+            "header": {
+              "rekey_id": 2,
+              "target": 3,
+              "type": "LEAVE",
+              "under": 7,
+              "under_epoch": 3
+            },
+            "nonce": "hjQqTh3pyYC1IYKS"
+          },
+          {
+            "ciphertext_and_tag": "KcaGxUUPU8CKPgKyDcWaOdRRlnO6K5YPJshSTHnnQjplrtZa3I9G0dZeBhpws75LraDjMvjQTlmwuax0ArZaa2FBUu2xRA8Iygc60ssII/BrpQUiuW4Q5f9cmlfZNVo=",
+            "header": {
+              "rekey_id": 2,
+              "target": 1,
+              "type": "LEAVE",
+              "under": 2,
+              "under_epoch": 1
+            },
+            "nonce": "vz2mSuADKJf0B2Rx"
+          },
+          {
+            "ciphertext_and_tag": "84AoWFiiTr4SXi2ki3j/DFh5gMoXhNWtr2si8aFSeMkrg4i2zVQqoCRJ/zpB+pJ6R3oGNws4SCwrkxyPQgrfos4qVpL3Kvdmb8vSF5Ok+IHchWok60GX2abIrgaDOzI=",
+            "header": {
+              "rekey_id": 2,
+              "target": 1,
+              "type": "LEAVE",
+              "under": 3,
+              "under_epoch": 3
+            },
+            "nonce": "tltYILDmpTypkvwe"
+          }
+        ],
+        "bootstrap_blocks": 0,
+        "changed_nodes": [
+          7,
+          3,
+          1
+        ],
+        "encrypted_blocks": 5,
+        "group_rekey_blocks": 5,
+        "height": 3,
+        "leave_bound": 6,
+        "member": "C7",
+        "operation": "LEAVE",
+        "root_epoch": 3
+      }
+    },
+    "state": {
+      "events": [
+        {
+          "actor": "KEY_SERVER",
+          "at": 1798654253.321128,
+          "detail": {},
+          "kind": "START",
+          "message": "Socket server sẵn sàng"
+        },
+        {
+          "actor": "C1",
+          "at": 1798654253.4244177,
+          "detail": {},
+          "kind": "START",
+          "message": "Socket server sẵn sàng"
+        },
+        {
+          "actor": "C2",
+          "at": 1798654253.5349417,
+          "detail": {},
+          "kind": "START",
+          "message": "Socket server sẵn sàng"
+        },
+        {
+          "actor": "C3",
+          "at": 1798654253.641228,
+          "detail": {},
+          "kind": "START",
+          "message": "Socket server sẵn sàng"
+        },
+        {
+          "actor": "C4",
+          "at": 1798654253.7429347,
+          "detail": {},
+          "kind": "START",
+          "message": "Socket server sẵn sàng"
+        },
+        {
+          "actor": "C5",
+          "at": 1798654253.8415372,
+          "detail": {},
+          "kind": "START",
+          "message": "Socket server sẵn sàng"
+        },
+        {
+          "actor": "C6",
+          "at": 1798654253.956281,
+          "detail": {},
+          "kind": "START",
+          "message": "Socket server sẵn sàng"
+        },
+        {
+          "actor": "C7",
+          "at": 1798654254.098304,
+          "detail": {},
+          "kind": "START",
+          "message": "Socket server sẵn sàng"
+        },
+        {
+          "actor": "C8",
+          "at": 1798654254.2015965,
+          "detail": {},
+          "kind": "START",
+          "message": "Socket server sẵn sàng"
+        },
+        {
+          "actor": "C1",
+          "at": 1798654254.2110445,
+          "detail": {},
+          "kind": "PROVISION",
+          "message": "Cấp khóa ban đầu qua kênh enrollment local: 4 khóa"
+        },
+        {
+          "actor": "C2",
+          "at": 1798654254.2118673,
+          "detail": {},
+          "kind": "PROVISION",
+          "message": "Cấp khóa ban đầu qua kênh enrollment local: 4 khóa"
+        },
+        {
+          "actor": "C3",
+          "at": 1798654254.2124636,
+          "detail": {},
+          "kind": "PROVISION",
+          "message": "Cấp khóa ban đầu qua kênh enrollment local: 4 khóa"
+        },
+        {
+          "actor": "C4",
+          "at": 1798654254.2130435,
+          "detail": {},
+          "kind": "PROVISION",
+          "message": "Cấp khóa ban đầu qua kênh enrollment local: 4 khóa"
+        },
+        {
+          "actor": "C5",
+          "at": 1798654254.2136164,
+          "detail": {},
+          "kind": "PROVISION",
+          "message": "Cấp khóa ban đầu qua kênh enrollment local: 4 khóa"
+        },
+        {
+          "actor": "C6",
+          "at": 1798654254.2142184,
+          "detail": {},
+          "kind": "PROVISION",
+          "message": "Cấp khóa ban đầu qua kênh enrollment local: 4 khóa"
+        },
+        {
+          "actor": "C7",
+          "at": 1798654254.2148297,
+          "detail": {},
+          "kind": "PROVISION",
+          "message": "Cấp khóa ban đầu qua kênh enrollment local: 4 khóa"
+        },
+        {
+          "actor": "C8",
+          "at": 1798654254.2153828,
+          "detail": {},
+          "kind": "PROVISION",
+          "message": "Cấp khóa ban đầu qua kênh enrollment local: 0 khóa"
+        },
+        {
+          "actor": "KEY_SERVER",
+          "at": 1798654254.2155695,
+          "detail": {},
+          "kind": "INIT",
+          "message": "LKH: capacity N=8, h=3; C1–C7 trong nhóm, C8 chờ Join"
+        },
+        {
+          "actor": "C8",
+          "at": 1798654254.219378,
+          "detail": {},
+          "kind": "PROVISION",
+          "message": "Cấp khóa ban đầu qua kênh enrollment local: 1 khóa"
+        },
+        {
+          "actor": "KEY_SERVER",
+          "at": 1798654254.2198706,
+          "detail": {
+            "header": {
+              "rekey_id": 1,
+              "target": 7,
+              "type": "JOIN",
+              "under": 7,
+              "under_epoch": 1
+            }
+          },
+          "kind": "REKEY_BLOCK",
+          "message": "JOIN: target K7 được bọc dưới K7 epoch 1"
+        },
+        {
+          "actor": "KEY_SERVER",
+          "at": 1798654254.2198942,
+          "detail": {
+            "header": {
+              "rekey_id": 1,
+              "target": 3,
+              "type": "JOIN",
+              "under": 3,
+              "under_epoch": 1
+            }
+          },
+          "kind": "REKEY_BLOCK",
+          "message": "JOIN: target K3 được bọc dưới K3 epoch 1"
+        },
+        {
+          "actor": "KEY_SERVER",
+          "at": 1798654254.2199023,
+          "detail": {
+            "header": {
+              "rekey_id": 1,
+              "target": 1,
+              "type": "JOIN",
+              "under": 1,
+              "under_epoch": 1
+            }
+          },
+          "kind": "REKEY_BLOCK",
+          "message": "JOIN: target K1 được bọc dưới K1 epoch 1"
+        },
+        {
+          "actor": "KEY_SERVER",
+          "at": 1798654254.2199082,
+          "detail": {
+            "header": {
+              "rekey_id": 1,
+              "target": 15,
+              "type": "JOIN_BOOTSTRAP",
+              "under": 15,
+              "under_epoch": 2
+            }
+          },
+          "kind": "REKEY_BLOCK",
+          "message": "JOIN_BOOTSTRAP: target K15 được bọc dưới K15 epoch 2"
+        },
+        {
+          "actor": "C1",
+          "at": 1798654254.221816,
+          "detail": {},
+          "kind": "REKEY_APPLIED",
+          "message": "Giải mã các KEK mới [1]; root epoch=2"
+        },
+        {
+          "actor": "C2",
+          "at": 1798654254.223979,
+          "detail": {},
+          "kind": "REKEY_APPLIED",
+          "message": "Giải mã các KEK mới [1]; root epoch=2"
+        },
+        {
+          "actor": "C3",
+          "at": 1798654254.2272007,
+          "detail": {},
+          "kind": "REKEY_APPLIED",
+          "message": "Giải mã các KEK mới [1]; root epoch=2"
+        },
+        {
+          "actor": "C4",
+          "at": 1798654254.230487,
+          "detail": {},
+          "kind": "REKEY_APPLIED",
+          "message": "Giải mã các KEK mới [1]; root epoch=2"
+        },
+        {
+          "actor": "C5",
+          "at": 1798654254.232782,
+          "detail": {},
+          "kind": "REKEY_APPLIED",
+          "message": "Giải mã các KEK mới [3, 1]; root epoch=2"
+        },
+        {
+          "actor": "C6",
+          "at": 1798654254.2349913,
+          "detail": {},
+          "kind": "REKEY_APPLIED",
+          "message": "Giải mã các KEK mới [3, 1]; root epoch=2"
+        },
+        {
+          "actor": "C7",
+          "at": 1798654254.2372622,
+          "detail": {},
+          "kind": "REKEY_APPLIED",
+          "message": "Giải mã các KEK mới [7, 3, 1]; root epoch=2"
+        },
+        {
+          "actor": "C8",
+          "at": 1798654254.2393825,
+          "detail": {},
+          "kind": "REKEY_APPLIED",
+          "message": "Giải mã các KEK mới [1, 3, 7]; root epoch=2"
+        },
+        {
+          "actor": "KEY_SERVER",
+          "at": 1798654254.2397094,
+          "detail": {
+            "changed_nodes": [
+              7,
+              3,
+              1,
+              15
+            ],
+            "encrypted_blocks": 4
+          },
+          "kind": "JOIN_REKEY",
+          "message": "C8: 3 rekey blocks + 1 bootstrap; root epoch=2"
+        },
+        {
+          "actor": "KEY_SERVER",
+          "at": 1798654254.243274,
+          "detail": {
+            "action": "PUBLISH",
+            "allowed": true,
+            "checks": {
+              "action": true,
+              "subject_role": true,
+              "time": true
+            },
+            "rule": "Role == Publisher AND Action == PUBLISH AND 08:00 <= Time <= 18:00",
+            "simulation_time": "10:00",
+            "subject": "C1",
+            "subject_role": "Publisher"
+          },
+          "kind": "ABAC_ALLOW",
+          "message": "C1 Role=Publisher, Action=PUBLISH, Time=10:00: ALLOW"
+        },
+        {
+          "actor": "C1",
+          "at": 1798654254.2439408,
+          "detail": {},
+          "kind": "DECRYPT_OK",
+          "message": "M1: Tin trước khi C7 rời nhóm"
+        },
+        {
+          "actor": "C2",
+          "at": 1798654254.2445908,
+          "detail": {},
+          "kind": "DECRYPT_OK",
+          "message": "M1: Tin trước khi C7 rời nhóm"
+        },
+        {
+          "actor": "C3",
+          "at": 1798654254.2452238,
+          "detail": {},
+          "kind": "DECRYPT_OK",
+          "message": "M1: Tin trước khi C7 rời nhóm"
+        },
+        {
+          "actor": "C4",
+          "at": 1798654254.2458968,
+          "detail": {},
+          "kind": "DECRYPT_OK",
+          "message": "M1: Tin trước khi C7 rời nhóm"
+        },
+        {
+          "actor": "C5",
+          "at": 1798654254.2464929,
+          "detail": {},
+          "kind": "DECRYPT_OK",
+          "message": "M1: Tin trước khi C7 rời nhóm"
+        },
+        {
+          "actor": "C6",
+          "at": 1798654254.2471828,
+          "detail": {},
+          "kind": "DECRYPT_OK",
+          "message": "M1: Tin trước khi C7 rời nhóm"
+        },
+        {
+          "actor": "C7",
+          "at": 1798654254.2477946,
+          "detail": {},
+          "kind": "DECRYPT_OK",
+          "message": "M1: Tin trước khi C7 rời nhóm"
+        },
+        {
+          "actor": "C8",
+          "at": 1798654254.24843,
+          "detail": {},
+          "kind": "DECRYPT_OK",
+          "message": "M1: Tin trước khi C7 rời nhóm"
+        },
+        {
+          "actor": "KEY_SERVER",
+          "at": 1798654254.2486243,
+          "detail": {},
+          "kind": "MULTICAST",
+          "message": "M1: một ciphertext AES-256-GCM, root epoch=2"
+        },
+        {
+          "actor": "C7",
+          "at": 1798654254.2526326,
+          "detail": {},
+          "kind": "LEFT",
+          "message": "Rời nhóm; cố tình giữ khóa cũ để kiểm tra bảo mật"
+        },
+        {
+          "actor": "KEY_SERVER",
+          "at": 1798654254.2531197,
+          "detail": {
+            "header": {
+              "rekey_id": 2,
+              "target": 7,
+              "type": "LEAVE",
+              "under": 15,
+              "under_epoch": 2
+            }
+          },
+          "kind": "REKEY_BLOCK",
+          "message": "LEAVE: target K7 được bọc dưới K15 epoch 2"
+        },
+        {
+          "actor": "KEY_SERVER",
+          "at": 1798654254.2531385,
+          "detail": {
+            "header": {
+              "rekey_id": 2,
+              "target": 3,
+              "type": "LEAVE",
+              "under": 6,
+              "under_epoch": 1
+            }
+          },
+          "kind": "REKEY_BLOCK",
+          "message": "LEAVE: target K3 được bọc dưới K6 epoch 1"
+        },
+        {
+          "actor": "KEY_SERVER",
+          "at": 1798654254.2531457,
+          "detail": {
+            "header": {
+              "rekey_id": 2,
+              "target": 3,
+              "type": "LEAVE",
+              "under": 7,
+              "under_epoch": 3
+            }
+          },
+          "kind": "REKEY_BLOCK",
+          "message": "LEAVE: target K3 được bọc dưới K7 epoch 3"
+        },
+        {
+          "actor": "KEY_SERVER",
+          "at": 1798654254.2531514,
+          "detail": {
+            "header": {
+              "rekey_id": 2,
+              "target": 1,
+              "type": "LEAVE",
+              "under": 2,
+              "under_epoch": 1
+            }
+          },
+          "kind": "REKEY_BLOCK",
+          "message": "LEAVE: target K1 được bọc dưới K2 epoch 1"
+        },
+        {
+          "actor": "KEY_SERVER",
+          "at": 1798654254.2531567,
+          "detail": {
+            "header": {
+              "rekey_id": 2,
+              "target": 1,
+              "type": "LEAVE",
+              "under": 3,
+              "under_epoch": 3
+            }
+          },
+          "kind": "REKEY_BLOCK",
+          "message": "LEAVE: target K1 được bọc dưới K3 epoch 3"
+        },
+        {
+          "actor": "C1",
+          "at": 1798654254.2536867,
+          "detail": {},
+          "kind": "REKEY_APPLIED",
+          "message": "Giải mã các KEK mới [1]; root epoch=3"
+        },
+        {
+          "actor": "C2",
+          "at": 1798654254.2543697,
+          "detail": {},
+          "kind": "REKEY_APPLIED",
+          "message": "Giải mã các KEK mới [1]; root epoch=3"
+        },
+        {
+          "actor": "C3",
+          "at": 1798654254.2550688,
+          "detail": {},
+          "kind": "REKEY_APPLIED",
+          "message": "Giải mã các KEK mới [1]; root epoch=3"
+        },
+        {
+          "actor": "C4",
+          "at": 1798654254.255752,
+          "detail": {},
+          "kind": "REKEY_APPLIED",
+          "message": "Giải mã các KEK mới [1]; root epoch=3"
+        },
+        {
+          "actor": "C5",
+          "at": 1798654254.2565672,
+          "detail": {},
+          "kind": "REKEY_APPLIED",
+          "message": "Giải mã các KEK mới [3, 1]; root epoch=3"
+        },
+        {
+          "actor": "C6",
+          "at": 1798654254.2572598,
+          "detail": {},
+          "kind": "REKEY_APPLIED",
+          "message": "Giải mã các KEK mới [3, 1]; root epoch=3"
+        },
+        {
+          "actor": "C8",
+          "at": 1798654254.2586198,
+          "detail": {},
+          "kind": "REKEY_APPLIED",
+          "message": "Giải mã các KEK mới [7, 3, 1]; root epoch=3"
+        },
+        {
+          "actor": "KEY_SERVER",
+          "at": 1798654254.2588453,
+          "detail": {
+            "changed_nodes": [
+              7,
+              3,
+              1
+            ],
+            "encrypted_blocks": 5
+          },
+          "kind": "LEAVE_REKEY",
+          "message": "C7: 5 rekey blocks + 0 bootstrap; root epoch=3"
+        },
+        {
+          "actor": "KEY_SERVER",
+          "at": 1798654254.2602177,
+          "detail": {
+            "action": "PUBLISH",
+            "allowed": true,
+            "checks": {
+              "action": true,
+              "subject_role": true,
+              "time": true
+            },
+            "rule": "Role == Publisher AND Action == PUBLISH AND 08:00 <= Time <= 18:00",
+            "simulation_time": "10:00",
+            "subject": "C1",
+            "subject_role": "Publisher"
+          },
+          "kind": "ABAC_ALLOW",
+          "message": "C1 Role=Publisher, Action=PUBLISH, Time=10:00: ALLOW"
+        },
+        {
+          "actor": "C1",
+          "at": 1798654254.2607944,
+          "detail": {},
+          "kind": "DECRYPT_OK",
+          "message": "M2: Tin mới sau khi C7 rời nhóm"
+        },
+        {
+          "actor": "C2",
+          "at": 1798654254.2615771,
+          "detail": {},
+          "kind": "DECRYPT_OK",
+          "message": "M2: Tin mới sau khi C7 rời nhóm"
+        },
+        {
+          "actor": "C3",
+          "at": 1798654254.262435,
+          "detail": {},
+          "kind": "DECRYPT_OK",
+          "message": "M2: Tin mới sau khi C7 rời nhóm"
+        },
+        {
+          "actor": "C4",
+          "at": 1798654254.263243,
+          "detail": {},
+          "kind": "DECRYPT_OK",
+          "message": "M2: Tin mới sau khi C7 rời nhóm"
+        },
+        {
+          "actor": "C5",
+          "at": 1798654254.264114,
+          "detail": {},
+          "kind": "DECRYPT_OK",
+          "message": "M2: Tin mới sau khi C7 rời nhóm"
+        },
+        {
+          "actor": "C6",
+          "at": 1798654254.2654989,
+          "detail": {},
+          "kind": "DECRYPT_OK",
+          "message": "M2: Tin mới sau khi C7 rời nhóm"
+        },
+        {
+          "actor": "C7",
+          "at": 1798654254.2662854,
+          "detail": {},
+          "kind": "GCM_REJECT",
+          "message": "Không giải mã được M2: thiếu/sai root key hoặc gói bị sửa"
+        },
+        {
+          "actor": "C8",
+          "at": 1798654254.267385,
+          "detail": {},
+          "kind": "DECRYPT_OK",
+          "message": "M2: Tin mới sau khi C7 rời nhóm"
+        },
+        {
+          "actor": "KEY_SERVER",
+          "at": 1798654254.2676694,
+          "detail": {},
+          "kind": "MULTICAST",
+          "message": "M2: một ciphertext AES-256-GCM, root epoch=3"
+        }
+      ],
+      "group": {
+        "abac": {
+          "action": "PUBLISH",
+          "allowed": true,
+          "checks": {
+            "action": true,
+            "subject_role": true,
+            "time": true
+          },
+          "rule": "Role == Publisher AND Action == PUBLISH AND 08:00 <= Time <= 18:00",
+          "simulation_time": "10:00",
+          "subject": "C1",
+          "subject_role": "Publisher"
+        },
+        "last_rekey": {
+          "acknowledgements": {
+            "C1": {
+              "root_epoch": 3,
+              "updated_nodes": [
+                1
+              ]
+            },
+            "C2": {
+              "root_epoch": 3,
+              "updated_nodes": [
+                1
+              ]
+            },
+            "C3": {
+              "root_epoch": 3,
+              "updated_nodes": [
+                1
+              ]
+            },
+            "C4": {
+              "root_epoch": 3,
+              "updated_nodes": [
+                1
+              ]
+            },
+            "C5": {
+              "root_epoch": 3,
+              "updated_nodes": [
+                3,
+                1
+              ]
+            },
+            "C6": {
+              "root_epoch": 3,
+              "updated_nodes": [
+                3,
+                1
+              ]
+            },
+            "C7": {
+              "root_epoch": 2,
+              "updated_nodes": []
+            },
+            "C8": {
+              "root_epoch": 3,
+              "updated_nodes": [
+                7,
+                3,
+                1
+              ]
+            }
+          },
+          "blocks": [
+            {
+              "ciphertext_and_tag": "2fgIKtbMp7sS02/J0KmS+OxuZ7Vkl6iX07qp0jPBoHYF4/ZlARUMNiMoBOGbSUs1jZsono/hs5RUFstU9ypWoeau5Vdwr24m2lgDKjVd6BBY07Q3kIk9Fqdr6dDTa10=",
+              "header": {
+                "rekey_id": 2,
+                "target": 7,
+                "type": "LEAVE",
+                "under": 15,
+                "under_epoch": 2
+              },
+              "nonce": "FMVD8G6VGcN5L+lR"
+            },
+            {
+              "ciphertext_and_tag": "JcrEn+4rL3+yvBllNNS0eQfZ44gnD1pWdPeJS6sc3B1vtK4zF6oA4saTDiw/yjN2A+OT5MSCOZC1Al3+xjGSLoZKVAR9re51Zg9t9OAArL7xldAAvBwcI0YrDKt9mBw=",
+              "header": {
+                "rekey_id": 2,
+                "target": 3,
+                "type": "LEAVE",
+                "under": 6,
+                "under_epoch": 1
+              },
+              "nonce": "S1JbZ2aWsvQJM6JJ"
+            },
+            {
+              "ciphertext_and_tag": "NX+LrbJY3RAGzNDGDsr4weomm8sDWZIeySqIjKPlVA9isl2yOvDupZ6ajkqjfZwxHv5xdD20wRHIKeU4L88FPiWO2N763EfHTYuUUxiplHwu78rlvlDCmjHjjxonQCg=",
+              "header": {
+                "rekey_id": 2,
+                "target": 3,
+                "type": "LEAVE",
+                "under": 7,
+                "under_epoch": 3
+              },
+              "nonce": "hjQqTh3pyYC1IYKS"
+            },
+            {
+              "ciphertext_and_tag": "KcaGxUUPU8CKPgKyDcWaOdRRlnO6K5YPJshSTHnnQjplrtZa3I9G0dZeBhpws75LraDjMvjQTlmwuax0ArZaa2FBUu2xRA8Iygc60ssII/BrpQUiuW4Q5f9cmlfZNVo=",
+              "header": {
+                "rekey_id": 2,
+                "target": 1,
+                "type": "LEAVE",
+                "under": 2,
+                "under_epoch": 1
+              },
+              "nonce": "vz2mSuADKJf0B2Rx"
+            },
+            {
+              "ciphertext_and_tag": "84AoWFiiTr4SXi2ki3j/DFh5gMoXhNWtr2si8aFSeMkrg4i2zVQqoCRJ/zpB+pJ6R3oGNws4SCwrkxyPQgrfos4qVpL3Kvdmb8vSF5Ok+IHchWok60GX2abIrgaDOzI=",
+              "header": {
+                "rekey_id": 2,
+                "target": 1,
+                "type": "LEAVE",
+                "under": 3,
+                "under_epoch": 3
+              },
+              "nonce": "tltYILDmpTypkvwe"
+            }
+          ],
+          "bootstrap_blocks": 0,
+          "changed_nodes": [
+            7,
+            3,
+            1
+          ],
+          "encrypted_blocks": 5,
+          "group_rekey_blocks": 5,
+          "height": 3,
+          "leave_bound": 6,
+          "member": "C7",
+          "operation": "LEAVE",
+          "root_epoch": 3
+        },
+        "members": [
+          "C1",
+          "C2",
+          "C3",
+          "C4",
+          "C5",
+          "C6",
+          "C8"
+        ],
+        "root_epoch": 3
+      },
+      "links": [],
+      "nodes": [
+        {
+          "detail": {
+            "abac": {
+              "action": "PUBLISH",
+              "allowed": true,
+              "checks": {
+                "action": true,
+                "subject_role": true,
+                "time": true
+              },
+              "rule": "Role == Publisher AND Action == PUBLISH AND 08:00 <= Time <= 18:00",
+              "simulation_time": "10:00",
+              "subject": "C1",
+              "subject_role": "Publisher"
+            },
+            "capacity": 8,
+            "height": 3,
+            "initialized": true,
+            "last_packet": {
+              "ciphertext_and_tag": "UgNel0/34isj+OqQGUxt8SS5XmgLZxNY9oYow75wVWXky8r+1gTbl4hZIU7/e5JrvM9hCDpBrME3N0yJ2iFvyXah7iT54/dLraho8Q==",
+              "header": {
+                "algorithm": "AES-256-GCM",
+                "message_id": 2,
+                "root_epoch": 3,
+                "sender": "C1",
+                "type": "MULTICAST"
+              },
+              "nonce": "7RKhFkqunxT4NUO3"
+            },
+            "last_rekey": {
+              "acknowledgements": {
+                "C1": {
+                  "root_epoch": 3,
+                  "updated_nodes": [
+                    1
+                  ]
+                },
+                "C2": {
+                  "root_epoch": 3,
+                  "updated_nodes": [
+                    1
+                  ]
+                },
+                "C3": {
+                  "root_epoch": 3,
+                  "updated_nodes": [
+                    1
+                  ]
+                },
+                "C4": {
+                  "root_epoch": 3,
+                  "updated_nodes": [
+                    1
+                  ]
+                },
+                "C5": {
+                  "root_epoch": 3,
+                  "updated_nodes": [
+                    3,
+                    1
+                  ]
+                },
+                "C6": {
+                  "root_epoch": 3,
+                  "updated_nodes": [
+                    3,
+                    1
+                  ]
+                },
+                "C7": {
+                  "root_epoch": 2,
+                  "updated_nodes": []
+                },
+                "C8": {
+                  "root_epoch": 3,
+                  "updated_nodes": [
+                    7,
+                    3,
+                    1
+                  ]
+                }
+              },
+              "blocks": [
+                {
+                  "ciphertext_and_tag": "2fgIKtbMp7sS02/J0KmS+OxuZ7Vkl6iX07qp0jPBoHYF4/ZlARUMNiMoBOGbSUs1jZsono/hs5RUFstU9ypWoeau5Vdwr24m2lgDKjVd6BBY07Q3kIk9Fqdr6dDTa10=",
+                  "header": {
+                    "rekey_id": 2,
+                    "target": 7,
+                    "type": "LEAVE",
+                    "under": 15,
+                    "under_epoch": 2
+                  },
+                  "nonce": "FMVD8G6VGcN5L+lR"
+                },
+                {
+                  "ciphertext_and_tag": "JcrEn+4rL3+yvBllNNS0eQfZ44gnD1pWdPeJS6sc3B1vtK4zF6oA4saTDiw/yjN2A+OT5MSCOZC1Al3+xjGSLoZKVAR9re51Zg9t9OAArL7xldAAvBwcI0YrDKt9mBw=",
+                  "header": {
+                    "rekey_id": 2,
+                    "target": 3,
+                    "type": "LEAVE",
+                    "under": 6,
+                    "under_epoch": 1
+                  },
+                  "nonce": "S1JbZ2aWsvQJM6JJ"
+                },
+                {
+                  "ciphertext_and_tag": "NX+LrbJY3RAGzNDGDsr4weomm8sDWZIeySqIjKPlVA9isl2yOvDupZ6ajkqjfZwxHv5xdD20wRHIKeU4L88FPiWO2N763EfHTYuUUxiplHwu78rlvlDCmjHjjxonQCg=",
+                  "header": {
+                    "rekey_id": 2,
+                    "target": 3,
+                    "type": "LEAVE",
+                    "under": 7,
+                    "under_epoch": 3
+                  },
+                  "nonce": "hjQqTh3pyYC1IYKS"
+                },
+                {
+                  "ciphertext_and_tag": "KcaGxUUPU8CKPgKyDcWaOdRRlnO6K5YPJshSTHnnQjplrtZa3I9G0dZeBhpws75LraDjMvjQTlmwuax0ArZaa2FBUu2xRA8Iygc60ssII/BrpQUiuW4Q5f9cmlfZNVo=",
+                  "header": {
+                    "rekey_id": 2,
+                    "target": 1,
+                    "type": "LEAVE",
+                    "under": 2,
+                    "under_epoch": 1
+                  },
+                  "nonce": "vz2mSuADKJf0B2Rx"
+                },
+                {
+                  "ciphertext_and_tag": "84AoWFiiTr4SXi2ki3j/DFh5gMoXhNWtr2si8aFSeMkrg4i2zVQqoCRJ/zpB+pJ6R3oGNws4SCwrkxyPQgrfos4qVpL3Kvdmb8vSF5Ok+IHchWok60GX2abIrgaDOzI=",
+                  "header": {
+                    "rekey_id": 2,
+                    "target": 1,
+                    "type": "LEAVE",
+                    "under": 3,
+                    "under_epoch": 3
+                  },
+                  "nonce": "tltYILDmpTypkvwe"
+                }
+              ],
+              "bootstrap_blocks": 0,
+              "changed_nodes": [
+                7,
+                3,
+                1
+              ],
+              "encrypted_blocks": 5,
+              "group_rekey_blocks": 5,
+              "height": 3,
+              "leave_bound": 6,
+              "member": "C7",
+              "operation": "LEAVE",
+              "root_epoch": 3
+            },
+            "members": [
+              "C1",
+              "C2",
+              "C3",
+              "C4",
+              "C5",
+              "C6",
+              "C8"
+            ],
+            "packet_count": 2,
+            "role": "Key Server",
+            "root_epoch": 3,
+            "root_fingerprint": "b51f698cce51",
+            "tree": [
+              {
+                "active": true,
+                "changed": true,
+                "epoch": 3,
+                "fingerprint": "b51f698cce51",
+                "id": 1,
+                "label": "K_root",
+                "member": null
+              },
+              {
+                "active": true,
+                "changed": false,
+                "epoch": 1,
+                "fingerprint": "52e41d8fb13d",
+                "id": 2,
+                "label": "K2",
+                "member": null
+              },
+              {
+                "active": true,
+                "changed": true,
+                "epoch": 3,
+                "fingerprint": "9f1ac743bcd4",
+                "id": 3,
+                "label": "K3",
+                "member": null
+              },
+              {
+                "active": true,
+                "changed": false,
+                "epoch": 1,
+                "fingerprint": "10eea65d810d",
+                "id": 4,
+                "label": "K4",
+                "member": null
+              },
+              {
+                "active": true,
+                "changed": false,
+                "epoch": 1,
+                "fingerprint": "a968a0d8ca86",
+                "id": 5,
+                "label": "K5",
+                "member": null
+              },
+              {
+                "active": true,
+                "changed": false,
+                "epoch": 1,
+                "fingerprint": "bde22d05bad8",
+                "id": 6,
+                "label": "K6",
+                "member": null
+              },
+              {
+                "active": true,
+                "changed": true,
+                "epoch": 3,
+                "fingerprint": "22c94246a66e",
+                "id": 7,
+                "label": "K7",
+                "member": null
+              },
+              {
+                "active": true,
+                "changed": false,
+                "epoch": 1,
+                "fingerprint": "76aa726b6953",
+                "id": 8,
+                "label": "K8",
+                "member": "C1"
+              },
+              {
+                "active": true,
+                "changed": false,
+                "epoch": 1,
+                "fingerprint": "03278d55b76c",
+                "id": 9,
+                "label": "K9",
+                "member": "C2"
+              },
+              {
+                "active": true,
+                "changed": false,
+                "epoch": 1,
+                "fingerprint": "489779c7d01c",
+                "id": 10,
+                "label": "K10",
+                "member": "C3"
+              },
+              {
+                "active": true,
+                "changed": false,
+                "epoch": 1,
+                "fingerprint": "a3ea1d50637f",
+                "id": 11,
+                "label": "K11",
+                "member": "C4"
+              },
+              {
+                "active": true,
+                "changed": false,
+                "epoch": 1,
+                "fingerprint": "9370d5dd50b9",
+                "id": 12,
+                "label": "K12",
+                "member": "C5"
+              },
+              {
+                "active": true,
+                "changed": false,
+                "epoch": 1,
+                "fingerprint": "6ee6ab7c3f85",
+                "id": 13,
+                "label": "K13",
+                "member": "C6"
+              },
+              {
+                "active": false,
+                "changed": false,
+                "epoch": 1,
+                "fingerprint": "c5ff2bc3e41b",
+                "id": 14,
+                "label": "K14",
+                "member": "C7"
+              },
+              {
+                "active": true,
+                "changed": false,
+                "epoch": 2,
+                "fingerprint": "31891d0280c1",
+                "id": 15,
+                "label": "K15",
+                "member": "C8"
+              }
+            ]
+          },
+          "id": "KEY_SERVER",
+          "label": "KEY_SERVER",
+          "online": true
+        },
+        {
+          "detail": {
+            "key_count": 4,
+            "keys": [
+              {
+                "epoch": 3,
+                "fingerprint": "b51f698cce51",
+                "node_id": 1
+              },
+              {
+                "epoch": 1,
+                "fingerprint": "52e41d8fb13d",
+                "node_id": 2
+              },
+              {
+                "epoch": 1,
+                "fingerprint": "10eea65d810d",
+                "node_id": 4
+              },
+              {
+                "epoch": 1,
+                "fingerprint": "76aa726b6953",
+                "node_id": 8
+              }
+            ],
+            "leaf_id": 8,
+            "member_active": true,
+            "received": [
+              {
+                "decrypted": true,
+                "message": "Tin trước khi C7 rời nhóm",
+                "message_id": 1,
+                "root_epoch": 2,
+                "sender": "C1"
+              },
+              {
+                "decrypted": true,
+                "message": "Tin mới sau khi C7 rời nhóm",
+                "message_id": 2,
+                "root_epoch": 3,
+                "sender": "C1"
+              }
+            ],
+            "rejected": 0,
+            "role": "Publisher",
+            "root_epoch": 3,
+            "root_fingerprint": "b51f698cce51"
+          },
+          "id": "C1",
+          "label": "C1",
+          "online": true
+        },
+        {
+          "detail": {
+            "key_count": 4,
+            "keys": [
+              {
+                "epoch": 3,
+                "fingerprint": "b51f698cce51",
+                "node_id": 1
+              },
+              {
+                "epoch": 1,
+                "fingerprint": "52e41d8fb13d",
+                "node_id": 2
+              },
+              {
+                "epoch": 1,
+                "fingerprint": "10eea65d810d",
+                "node_id": 4
+              },
+              {
+                "epoch": 1,
+                "fingerprint": "03278d55b76c",
+                "node_id": 9
+              }
+            ],
+            "leaf_id": 9,
+            "member_active": true,
+            "received": [
+              {
+                "decrypted": true,
+                "message": "Tin trước khi C7 rời nhóm",
+                "message_id": 1,
+                "root_epoch": 2,
+                "sender": "C1"
+              },
+              {
+                "decrypted": true,
+                "message": "Tin mới sau khi C7 rời nhóm",
+                "message_id": 2,
+                "root_epoch": 3,
+                "sender": "C1"
+              }
+            ],
+            "rejected": 0,
+            "role": "Subscriber",
+            "root_epoch": 3,
+            "root_fingerprint": "b51f698cce51"
+          },
+          "id": "C2",
+          "label": "C2",
+          "online": true
+        },
+        {
+          "detail": {
+            "key_count": 4,
+            "keys": [
+              {
+                "epoch": 3,
+                "fingerprint": "b51f698cce51",
+                "node_id": 1
+              },
+              {
+                "epoch": 1,
+                "fingerprint": "52e41d8fb13d",
+                "node_id": 2
+              },
+              {
+                "epoch": 1,
+                "fingerprint": "a968a0d8ca86",
+                "node_id": 5
+              },
+              {
+                "epoch": 1,
+                "fingerprint": "489779c7d01c",
+                "node_id": 10
+              }
+            ],
+            "leaf_id": 10,
+            "member_active": true,
+            "received": [
+              {
+                "decrypted": true,
+                "message": "Tin trước khi C7 rời nhóm",
+                "message_id": 1,
+                "root_epoch": 2,
+                "sender": "C1"
+              },
+              {
+                "decrypted": true,
+                "message": "Tin mới sau khi C7 rời nhóm",
+                "message_id": 2,
+                "root_epoch": 3,
+                "sender": "C1"
+              }
+            ],
+            "rejected": 0,
+            "role": "Subscriber",
+            "root_epoch": 3,
+            "root_fingerprint": "b51f698cce51"
+          },
+          "id": "C3",
+          "label": "C3",
+          "online": true
+        },
+        {
+          "detail": {
+            "key_count": 4,
+            "keys": [
+              {
+                "epoch": 3,
+                "fingerprint": "b51f698cce51",
+                "node_id": 1
+              },
+              {
+                "epoch": 1,
+                "fingerprint": "52e41d8fb13d",
+                "node_id": 2
+              },
+              {
+                "epoch": 1,
+                "fingerprint": "a968a0d8ca86",
+                "node_id": 5
+              },
+              {
+                "epoch": 1,
+                "fingerprint": "a3ea1d50637f",
+                "node_id": 11
+              }
+            ],
+            "leaf_id": 11,
+            "member_active": true,
+            "received": [
+              {
+                "decrypted": true,
+                "message": "Tin trước khi C7 rời nhóm",
+                "message_id": 1,
+                "root_epoch": 2,
+                "sender": "C1"
+              },
+              {
+                "decrypted": true,
+                "message": "Tin mới sau khi C7 rời nhóm",
+                "message_id": 2,
+                "root_epoch": 3,
+                "sender": "C1"
+              }
+            ],
+            "rejected": 0,
+            "role": "Subscriber",
+            "root_epoch": 3,
+            "root_fingerprint": "b51f698cce51"
+          },
+          "id": "C4",
+          "label": "C4",
+          "online": true
+        },
+        {
+          "detail": {
+            "key_count": 4,
+            "keys": [
+              {
+                "epoch": 3,
+                "fingerprint": "b51f698cce51",
+                "node_id": 1
+              },
+              {
+                "epoch": 3,
+                "fingerprint": "9f1ac743bcd4",
+                "node_id": 3
+              },
+              {
+                "epoch": 1,
+                "fingerprint": "bde22d05bad8",
+                "node_id": 6
+              },
+              {
+                "epoch": 1,
+                "fingerprint": "9370d5dd50b9",
+                "node_id": 12
+              }
+            ],
+            "leaf_id": 12,
+            "member_active": true,
+            "received": [
+              {
+                "decrypted": true,
+                "message": "Tin trước khi C7 rời nhóm",
+                "message_id": 1,
+                "root_epoch": 2,
+                "sender": "C1"
+              },
+              {
+                "decrypted": true,
+                "message": "Tin mới sau khi C7 rời nhóm",
+                "message_id": 2,
+                "root_epoch": 3,
+                "sender": "C1"
+              }
+            ],
+            "rejected": 0,
+            "role": "Subscriber",
+            "root_epoch": 3,
+            "root_fingerprint": "b51f698cce51"
+          },
+          "id": "C5",
+          "label": "C5",
+          "online": true
+        },
+        {
+          "detail": {
+            "key_count": 4,
+            "keys": [
+              {
+                "epoch": 3,
+                "fingerprint": "b51f698cce51",
+                "node_id": 1
+              },
+              {
+                "epoch": 3,
+                "fingerprint": "9f1ac743bcd4",
+                "node_id": 3
+              },
+              {
+                "epoch": 1,
+                "fingerprint": "bde22d05bad8",
+                "node_id": 6
+              },
+              {
+                "epoch": 1,
+                "fingerprint": "6ee6ab7c3f85",
+                "node_id": 13
+              }
+            ],
+            "leaf_id": 13,
+            "member_active": true,
+            "received": [
+              {
+                "decrypted": true,
+                "message": "Tin trước khi C7 rời nhóm",
+                "message_id": 1,
+                "root_epoch": 2,
+                "sender": "C1"
+              },
+              {
+                "decrypted": true,
+                "message": "Tin mới sau khi C7 rời nhóm",
+                "message_id": 2,
+                "root_epoch": 3,
+                "sender": "C1"
+              }
+            ],
+            "rejected": 0,
+            "role": "Subscriber",
+            "root_epoch": 3,
+            "root_fingerprint": "b51f698cce51"
+          },
+          "id": "C6",
+          "label": "C6",
+          "online": true
+        },
+        {
+          "detail": {
+            "key_count": 4,
+            "keys": [
+              {
+                "epoch": 2,
+                "fingerprint": "3bbfe02f81cb",
+                "node_id": 1
+              },
+              {
+                "epoch": 2,
+                "fingerprint": "d2b965eb45d9",
+                "node_id": 3
+              },
+              {
+                "epoch": 2,
+                "fingerprint": "69d1d3cbdb9a",
+                "node_id": 7
+              },
+              {
+                "epoch": 1,
+                "fingerprint": "c5ff2bc3e41b",
+                "node_id": 14
+              }
+            ],
+            "leaf_id": 14,
+            "member_active": false,
+            "received": [
+              {
+                "decrypted": true,
+                "message": "Tin trước khi C7 rời nhóm",
+                "message_id": 1,
+                "root_epoch": 2,
+                "sender": "C1"
+              }
+            ],
+            "rejected": 1,
+            "role": "Subscriber",
+            "root_epoch": 2,
+            "root_fingerprint": "3bbfe02f81cb"
+          },
+          "id": "C7",
+          "label": "C7",
+          "online": true
+        },
+        {
+          "detail": {
+            "key_count": 4,
+            "keys": [
+              {
+                "epoch": 3,
+                "fingerprint": "b51f698cce51",
+                "node_id": 1
+              },
+              {
+                "epoch": 3,
+                "fingerprint": "9f1ac743bcd4",
+                "node_id": 3
+              },
+              {
+                "epoch": 3,
+                "fingerprint": "22c94246a66e",
+                "node_id": 7
+              },
+              {
+                "epoch": 2,
+                "fingerprint": "31891d0280c1",
+                "node_id": 15
+              }
+            ],
+            "leaf_id": 15,
+            "member_active": true,
+            "received": [
+              {
+                "decrypted": true,
+                "message": "Tin trước khi C7 rời nhóm",
+                "message_id": 1,
+                "root_epoch": 2,
+                "sender": "C1"
+              },
+              {
+                "decrypted": true,
+                "message": "Tin mới sau khi C7 rời nhóm",
+                "message_id": 2,
+                "root_epoch": 3,
+                "sender": "C1"
+              }
+            ],
+            "rejected": 0,
+            "role": "Subscriber",
+            "root_epoch": 3,
+            "root_fingerprint": "b51f698cce51"
+          },
+          "id": "C8",
+          "label": "C8",
+          "online": true
+        }
+      ],
+      "result": {
+        "departed_attempt": {
+          "decrypted": false,
+          "held_epoch": 2,
+          "packet_epoch": 3,
+          "reason": "AES-GCM authentication failed"
+        },
+        "message": "C7 vẫn giữ khóa cũ nhưng không giải mã được tin mới; các thành viên còn lại giải mã thành công.",
+        "receivers": {
+          "C1": {
+            "decrypted": true,
+            "message": "Tin mới sau khi C7 rời nhóm",
+            "message_id": 2,
+            "root_epoch": 3,
+            "sender": "C1"
+          },
+          "C2": {
+            "decrypted": true,
+            "message": "Tin mới sau khi C7 rời nhóm",
+            "message_id": 2,
+            "root_epoch": 3,
+            "sender": "C1"
+          },
+          "C3": {
+            "decrypted": true,
+            "message": "Tin mới sau khi C7 rời nhóm",
+            "message_id": 2,
+            "root_epoch": 3,
+            "sender": "C1"
+          },
+          "C4": {
+            "decrypted": true,
+            "message": "Tin mới sau khi C7 rời nhóm",
+            "message_id": 2,
+            "root_epoch": 3,
+            "sender": "C1"
+          },
+          "C5": {
+            "decrypted": true,
+            "message": "Tin mới sau khi C7 rời nhóm",
+            "message_id": 2,
+            "root_epoch": 3,
+            "sender": "C1"
+          },
+          "C6": {
+            "decrypted": true,
+            "message": "Tin mới sau khi C7 rời nhóm",
+            "message_id": 2,
+            "root_epoch": 3,
+            "sender": "C1"
+          },
+          "C7": {
+            "decrypted": false,
+            "held_epoch": 2,
+            "packet_epoch": 3,
+            "reason": "AES-GCM authentication failed"
+          },
+          "C8": {
+            "decrypted": true,
+            "message": "Tin mới sau khi C7 rời nhóm",
+            "message_id": 2,
+            "root_epoch": 3,
+            "sender": "C1"
+          }
+        },
+        "rekey": {
+          "acknowledgements": {
+            "C1": {
+              "root_epoch": 3,
+              "updated_nodes": [
+                1
+              ]
+            },
+            "C2": {
+              "root_epoch": 3,
+              "updated_nodes": [
+                1
+              ]
+            },
+            "C3": {
+              "root_epoch": 3,
+              "updated_nodes": [
+                1
+              ]
+            },
+            "C4": {
+              "root_epoch": 3,
+              "updated_nodes": [
+                1
+              ]
+            },
+            "C5": {
+              "root_epoch": 3,
+              "updated_nodes": [
+                3,
+                1
+              ]
+            },
+            "C6": {
+              "root_epoch": 3,
+              "updated_nodes": [
+                3,
+                1
+              ]
+            },
+            "C7": {
+              "root_epoch": 2,
+              "updated_nodes": []
+            },
+            "C8": {
+              "root_epoch": 3,
+              "updated_nodes": [
+                7,
+                3,
+                1
+              ]
+            }
+          },
+          "blocks": [
+            {
+              "ciphertext_and_tag": "2fgIKtbMp7sS02/J0KmS+OxuZ7Vkl6iX07qp0jPBoHYF4/ZlARUMNiMoBOGbSUs1jZsono/hs5RUFstU9ypWoeau5Vdwr24m2lgDKjVd6BBY07Q3kIk9Fqdr6dDTa10=",
+              "header": {
+                "rekey_id": 2,
+                "target": 7,
+                "type": "LEAVE",
+                "under": 15,
+                "under_epoch": 2
+              },
+              "nonce": "FMVD8G6VGcN5L+lR"
+            },
+            {
+              "ciphertext_and_tag": "JcrEn+4rL3+yvBllNNS0eQfZ44gnD1pWdPeJS6sc3B1vtK4zF6oA4saTDiw/yjN2A+OT5MSCOZC1Al3+xjGSLoZKVAR9re51Zg9t9OAArL7xldAAvBwcI0YrDKt9mBw=",
+              "header": {
+                "rekey_id": 2,
+                "target": 3,
+                "type": "LEAVE",
+                "under": 6,
+                "under_epoch": 1
+              },
+              "nonce": "S1JbZ2aWsvQJM6JJ"
+            },
+            {
+              "ciphertext_and_tag": "NX+LrbJY3RAGzNDGDsr4weomm8sDWZIeySqIjKPlVA9isl2yOvDupZ6ajkqjfZwxHv5xdD20wRHIKeU4L88FPiWO2N763EfHTYuUUxiplHwu78rlvlDCmjHjjxonQCg=",
+              "header": {
+                "rekey_id": 2,
+                "target": 3,
+                "type": "LEAVE",
+                "under": 7,
+                "under_epoch": 3
+              },
+              "nonce": "hjQqTh3pyYC1IYKS"
+            },
+            {
+              "ciphertext_and_tag": "KcaGxUUPU8CKPgKyDcWaOdRRlnO6K5YPJshSTHnnQjplrtZa3I9G0dZeBhpws75LraDjMvjQTlmwuax0ArZaa2FBUu2xRA8Iygc60ssII/BrpQUiuW4Q5f9cmlfZNVo=",
+              "header": {
+                "rekey_id": 2,
+                "target": 1,
+                "type": "LEAVE",
+                "under": 2,
+                "under_epoch": 1
+              },
+              "nonce": "vz2mSuADKJf0B2Rx"
+            },
+            {
+              "ciphertext_and_tag": "84AoWFiiTr4SXi2ki3j/DFh5gMoXhNWtr2si8aFSeMkrg4i2zVQqoCRJ/zpB+pJ6R3oGNws4SCwrkxyPQgrfos4qVpL3Kvdmb8vSF5Ok+IHchWok60GX2abIrgaDOzI=",
+              "header": {
+                "rekey_id": 2,
+                "target": 1,
+                "type": "LEAVE",
+                "under": 3,
+                "under_epoch": 3
+              },
+              "nonce": "tltYILDmpTypkvwe"
+            }
+          ],
+          "bootstrap_blocks": 0,
+          "changed_nodes": [
+            7,
+            3,
+            1
+          ],
+          "encrypted_blocks": 5,
+          "group_rekey_blocks": 5,
+          "height": 3,
+          "leave_bound": 6,
+          "member": "C7",
+          "operation": "LEAVE",
+          "root_epoch": 3
+        }
+      },
+      "tree": [
+        {
+          "active": true,
+          "changed": true,
+          "epoch": 3,
+          "fingerprint": "b51f698cce51",
+          "id": 1,
+          "label": "K_root",
+          "member": null
+        },
+        {
+          "active": true,
+          "changed": false,
+          "epoch": 1,
+          "fingerprint": "52e41d8fb13d",
+          "id": 2,
+          "label": "K2",
+          "member": null
+        },
+        {
+          "active": true,
+          "changed": true,
+          "epoch": 3,
+          "fingerprint": "9f1ac743bcd4",
+          "id": 3,
+          "label": "K3",
+          "member": null
+        },
+        {
+          "active": true,
+          "changed": false,
+          "epoch": 1,
+          "fingerprint": "10eea65d810d",
+          "id": 4,
+          "label": "K4",
+          "member": null
+        },
+        {
+          "active": true,
+          "changed": false,
+          "epoch": 1,
+          "fingerprint": "a968a0d8ca86",
+          "id": 5,
+          "label": "K5",
+          "member": null
+        },
+        {
+          "active": true,
+          "changed": false,
+          "epoch": 1,
+          "fingerprint": "bde22d05bad8",
+          "id": 6,
+          "label": "K6",
+          "member": null
+        },
+        {
+          "active": true,
+          "changed": true,
+          "epoch": 3,
+          "fingerprint": "22c94246a66e",
+          "id": 7,
+          "label": "K7",
+          "member": null
+        },
+        {
+          "active": true,
+          "changed": false,
+          "epoch": 1,
+          "fingerprint": "76aa726b6953",
+          "id": 8,
+          "label": "K8",
+          "member": "C1"
+        },
+        {
+          "active": true,
+          "changed": false,
+          "epoch": 1,
+          "fingerprint": "03278d55b76c",
+          "id": 9,
+          "label": "K9",
+          "member": "C2"
+        },
+        {
+          "active": true,
+          "changed": false,
+          "epoch": 1,
+          "fingerprint": "489779c7d01c",
+          "id": 10,
+          "label": "K10",
+          "member": "C3"
+        },
+        {
+          "active": true,
+          "changed": false,
+          "epoch": 1,
+          "fingerprint": "a3ea1d50637f",
+          "id": 11,
+          "label": "K11",
+          "member": "C4"
+        },
+        {
+          "active": true,
+          "changed": false,
+          "epoch": 1,
+          "fingerprint": "9370d5dd50b9",
+          "id": 12,
+          "label": "K12",
+          "member": "C5"
+        },
+        {
+          "active": true,
+          "changed": false,
+          "epoch": 1,
+          "fingerprint": "6ee6ab7c3f85",
+          "id": 13,
+          "label": "K13",
+          "member": "C6"
+        },
+        {
+          "active": false,
+          "changed": false,
+          "epoch": 1,
+          "fingerprint": "c5ff2bc3e41b",
+          "id": 14,
+          "label": "K14",
+          "member": "C7"
+        },
+        {
+          "active": true,
+          "changed": false,
+          "epoch": 2,
+          "fingerprint": "31891d0280c1",
+          "id": 15,
+          "label": "K15",
+          "member": "C8"
+        }
+      ]
+    }
+  },
+  "abac": {
+    "ok": true,
+    "result": {
+      "allowed": {
+        "action": "PUBLISH",
+        "allowed": true,
+        "checks": {
+          "action": true,
+          "subject_role": true,
+          "time": true
+        },
+        "rule": "Role == Publisher AND Action == PUBLISH AND 08:00 <= Time <= 18:00",
+        "simulation_time": "10:00",
+        "subject": "C1",
+        "subject_role": "Publisher"
+      },
+      "message": "ABAC đã kiểm tra Subject, Action, Time; chỉ Publisher + PUBLISH + đúng giờ được gửi.",
+      "outside_time": {
+        "action": "PUBLISH",
+        "allowed": false,
+        "checks": {
+          "action": true,
+          "subject_role": true,
+          "time": false
+        },
+        "rule": "Role == Publisher AND Action == PUBLISH AND 08:00 <= Time <= 18:00",
+        "simulation_time": "19:00",
+        "subject": "C1",
+        "subject_role": "Publisher"
+      },
+      "wrong_action": {
+        "action": "READ",
+        "allowed": false,
+        "checks": {
+          "action": false,
+          "subject_role": true,
+          "time": true
+        },
+        "rule": "Role == Publisher AND Action == PUBLISH AND 08:00 <= Time <= 18:00",
+        "simulation_time": "10:00",
+        "subject": "C1",
+        "subject_role": "Publisher"
+      },
+      "wrong_role": {
+        "action": "PUBLISH",
+        "allowed": false,
+        "checks": {
+          "action": true,
+          "subject_role": false,
+          "time": true
+        },
+        "rule": "Role == Publisher AND Action == PUBLISH AND 08:00 <= Time <= 18:00",
+        "simulation_time": "10:00",
+        "subject": "C2",
+        "subject_role": "Subscriber"
+      }
+    },
+    "state": {
+      "events": [
+        {
+          "actor": "KEY_SERVER",
+          "at": 1798654254.676876,
+          "detail": {},
+          "kind": "START",
+          "message": "Socket server sẵn sàng"
+        },
+        {
+          "actor": "C1",
+          "at": 1798654254.8310304,
+          "detail": {},
+          "kind": "START",
+          "message": "Socket server sẵn sàng"
+        },
+        {
+          "actor": "C2",
+          "at": 1798654254.970579,
+          "detail": {},
+          "kind": "START",
+          "message": "Socket server sẵn sàng"
+        },
+        {
+          "actor": "C3",
+          "at": 1798654255.0988376,
+          "detail": {},
+          "kind": "START",
+          "message": "Socket server sẵn sàng"
+        },
+        {
+          "actor": "C4",
+          "at": 1798654255.2507875,
+          "detail": {},
+          "kind": "START",
+          "message": "Socket server sẵn sàng"
+        },
+        {
+          "actor": "C5",
+          "at": 1798654255.377922,
+          "detail": {},
+          "kind": "START",
+          "message": "Socket server sẵn sàng"
+        },
+        {
+          "actor": "C6",
+          "at": 1798654255.4733589,
+          "detail": {},
+          "kind": "START",
+          "message": "Socket server sẵn sàng"
+        },
+        {
+          "actor": "C7",
+          "at": 1798654255.6034214,
+          "detail": {},
+          "kind": "START",
+          "message": "Socket server sẵn sàng"
+        },
+        {
+          "actor": "C8",
+          "at": 1798654255.7993853,
+          "detail": {},
+          "kind": "START",
+          "message": "Socket server sẵn sàng"
+        },
+        {
+          "actor": "C1",
+          "at": 1798654255.853464,
+          "detail": {},
+          "kind": "PROVISION",
+          "message": "Cấp khóa ban đầu qua kênh enrollment local: 4 khóa"
+        },
+        {
+          "actor": "C2",
+          "at": 1798654255.8543258,
+          "detail": {},
+          "kind": "PROVISION",
+          "message": "Cấp khóa ban đầu qua kênh enrollment local: 4 khóa"
+        },
+        {
+          "actor": "C3",
+          "at": 1798654255.8550057,
+          "detail": {},
+          "kind": "PROVISION",
+          "message": "Cấp khóa ban đầu qua kênh enrollment local: 4 khóa"
+        },
+        {
+          "actor": "C4",
+          "at": 1798654255.8556807,
+          "detail": {},
+          "kind": "PROVISION",
+          "message": "Cấp khóa ban đầu qua kênh enrollment local: 4 khóa"
+        },
+        {
+          "actor": "C5",
+          "at": 1798654255.8563774,
+          "detail": {},
+          "kind": "PROVISION",
+          "message": "Cấp khóa ban đầu qua kênh enrollment local: 4 khóa"
+        },
+        {
+          "actor": "C6",
+          "at": 1798654255.85702,
+          "detail": {},
+          "kind": "PROVISION",
+          "message": "Cấp khóa ban đầu qua kênh enrollment local: 4 khóa"
+        },
+        {
+          "actor": "C7",
+          "at": 1798654255.8579595,
+          "detail": {},
+          "kind": "PROVISION",
+          "message": "Cấp khóa ban đầu qua kênh enrollment local: 4 khóa"
+        },
+        {
+          "actor": "C8",
+          "at": 1798654255.8586736,
+          "detail": {},
+          "kind": "PROVISION",
+          "message": "Cấp khóa ban đầu qua kênh enrollment local: 0 khóa"
+        },
+        {
+          "actor": "KEY_SERVER",
+          "at": 1798654255.8588753,
+          "detail": {},
+          "kind": "INIT",
+          "message": "LKH: capacity N=8, h=3; C1–C7 trong nhóm, C8 chờ Join"
+        },
+        {
+          "actor": "KEY_SERVER",
+          "at": 1798654255.866116,
+          "detail": {
+            "action": "PUBLISH",
+            "allowed": false,
+            "checks": {
+              "action": true,
+              "subject_role": false,
+              "time": true
+            },
+            "rule": "Role == Publisher AND Action == PUBLISH AND 08:00 <= Time <= 18:00",
+            "simulation_time": "10:00",
+            "subject": "C2",
+            "subject_role": "Subscriber"
+          },
+          "kind": "ABAC_DENY",
+          "message": "C2 Role=Subscriber, Action=PUBLISH, Time=10:00: DENY"
+        },
+        {
+          "actor": "KEY_SERVER",
+          "at": 1798654255.8708053,
+          "detail": {
+            "action": "PUBLISH",
+            "allowed": false,
+            "checks": {
+              "action": true,
+              "subject_role": true,
+              "time": false
+            },
+            "rule": "Role == Publisher AND Action == PUBLISH AND 08:00 <= Time <= 18:00",
+            "simulation_time": "19:00",
+            "subject": "C1",
+            "subject_role": "Publisher"
+          },
+          "kind": "ABAC_DENY",
+          "message": "C1 Role=Publisher, Action=PUBLISH, Time=19:00: DENY"
+        },
+        {
+          "actor": "KEY_SERVER",
+          "at": 1798654255.872239,
+          "detail": {
+            "action": "READ",
+            "allowed": false,
+            "checks": {
+              "action": false,
+              "subject_role": true,
+              "time": true
+            },
+            "rule": "Role == Publisher AND Action == PUBLISH AND 08:00 <= Time <= 18:00",
+            "simulation_time": "10:00",
+            "subject": "C1",
+            "subject_role": "Publisher"
+          },
+          "kind": "ABAC_DENY",
+          "message": "C1 Role=Publisher, Action=READ, Time=10:00: DENY"
+        },
+        {
+          "actor": "KEY_SERVER",
+          "at": 1798654255.8750272,
+          "detail": {
+            "action": "PUBLISH",
+            "allowed": true,
+            "checks": {
+              "action": true,
+              "subject_role": true,
+              "time": true
+            },
+            "rule": "Role == Publisher AND Action == PUBLISH AND 08:00 <= Time <= 18:00",
+            "simulation_time": "10:00",
+            "subject": "C1",
+            "subject_role": "Publisher"
+          },
+          "kind": "ABAC_ALLOW",
+          "message": "C1 Role=Publisher, Action=PUBLISH, Time=10:00: ALLOW"
+        },
+        {
+          "actor": "C1",
+          "at": 1798654255.8815541,
+          "detail": {},
+          "kind": "DECRYPT_OK",
+          "message": "M1: Xin chào nhóm!"
+        },
+        {
+          "actor": "C2",
+          "at": 1798654255.8840644,
+          "detail": {},
+          "kind": "DECRYPT_OK",
+          "message": "M1: Xin chào nhóm!"
+        },
+        {
+          "actor": "C3",
+          "at": 1798654255.888183,
+          "detail": {},
+          "kind": "DECRYPT_OK",
+          "message": "M1: Xin chào nhóm!"
+        },
+        {
+          "actor": "C4",
+          "at": 1798654255.8920302,
+          "detail": {},
+          "kind": "DECRYPT_OK",
+          "message": "M1: Xin chào nhóm!"
+        },
+        {
+          "actor": "C5",
+          "at": 1798654255.8972037,
+          "detail": {},
+          "kind": "DECRYPT_OK",
+          "message": "M1: Xin chào nhóm!"
+        },
+        {
+          "actor": "C6",
+          "at": 1798654255.9014826,
+          "detail": {},
+          "kind": "DECRYPT_OK",
+          "message": "M1: Xin chào nhóm!"
+        },
+        {
+          "actor": "C7",
+          "at": 1798654255.9050407,
+          "detail": {},
+          "kind": "DECRYPT_OK",
+          "message": "M1: Xin chào nhóm!"
+        },
+        {
+          "actor": "C8",
+          "at": 1798654255.907593,
+          "detail": {},
+          "kind": "GCM_REJECT",
+          "message": "Không giải mã được M1: thiếu/sai root key hoặc gói bị sửa"
+        },
+        {
+          "actor": "KEY_SERVER",
+          "at": 1798654255.9082541,
+          "detail": {},
+          "kind": "MULTICAST",
+          "message": "M1: một ciphertext AES-256-GCM, root epoch=1"
+        }
+      ],
+      "group": {
+        "abac": {
+          "action": "PUBLISH",
+          "allowed": true,
+          "checks": {
+            "action": true,
+            "subject_role": true,
+            "time": true
+          },
+          "rule": "Role == Publisher AND Action == PUBLISH AND 08:00 <= Time <= 18:00",
+          "simulation_time": "10:00",
+          "subject": "C1",
+          "subject_role": "Publisher"
+        },
+        "last_rekey": {},
+        "members": [
+          "C1",
+          "C2",
+          "C3",
+          "C4",
+          "C5",
+          "C6",
+          "C7"
+        ],
+        "root_epoch": 1
+      },
+      "links": [],
+      "nodes": [
+        {
+          "detail": {
+            "abac": {
+              "action": "PUBLISH",
+              "allowed": true,
+              "checks": {
+                "action": true,
+                "subject_role": true,
+                "time": true
+              },
+              "rule": "Role == Publisher AND Action == PUBLISH AND 08:00 <= Time <= 18:00",
+              "simulation_time": "10:00",
+              "subject": "C1",
+              "subject_role": "Publisher"
+            },
+            "capacity": 8,
+            "height": 3,
+            "initialized": true,
+            "last_packet": {
+              "ciphertext_and_tag": "NJ4ewprvjjH2n9ulWTWUb6mIO6H/VPeriRokjT1MfETyI/hMeJRzflClKJg+JSQb1hRXOkrg8f4jhBWr",
+              "header": {
+                "algorithm": "AES-256-GCM",
+                "message_id": 1,
+                "root_epoch": 1,
+                "sender": "C1",
+                "type": "MULTICAST"
+              },
+              "nonce": "jFpJcLnwA/TEWhgE"
+            },
+            "last_rekey": {},
+            "members": [
+              "C1",
+              "C2",
+              "C3",
+              "C4",
+              "C5",
+              "C6",
+              "C7"
+            ],
+            "packet_count": 1,
+            "role": "Key Server",
+            "root_epoch": 1,
+            "root_fingerprint": "ecdb7525f559",
+            "tree": [
+              {
+                "active": true,
+                "changed": false,
+                "epoch": 1,
+                "fingerprint": "ecdb7525f559",
+                "id": 1,
+                "label": "K_root",
+                "member": null
+              },
+              {
+                "active": true,
+                "changed": false,
+                "epoch": 1,
+                "fingerprint": "b3bad33b41cc",
+                "id": 2,
+                "label": "K2",
+                "member": null
+              },
+              {
+                "active": true,
+                "changed": false,
+                "epoch": 1,
+                "fingerprint": "354ad30c7e35",
+                "id": 3,
+                "label": "K3",
+                "member": null
+              },
+              {
+                "active": true,
+                "changed": false,
+                "epoch": 1,
+                "fingerprint": "558d91ef8970",
+                "id": 4,
+                "label": "K4",
+                "member": null
+              },
+              {
+                "active": true,
+                "changed": false,
+                "epoch": 1,
+                "fingerprint": "2195d8fb1935",
+                "id": 5,
+                "label": "K5",
+                "member": null
+              },
+              {
+                "active": true,
+                "changed": false,
+                "epoch": 1,
+                "fingerprint": "54620d622b0b",
+                "id": 6,
+                "label": "K6",
+                "member": null
+              },
+              {
+                "active": true,
+                "changed": false,
+                "epoch": 1,
+                "fingerprint": "13ec7607f16e",
+                "id": 7,
+                "label": "K7",
+                "member": null
+              },
+              {
+                "active": true,
+                "changed": false,
+                "epoch": 1,
+                "fingerprint": "a3bf50bfdd4c",
+                "id": 8,
+                "label": "K8",
+                "member": "C1"
+              },
+              {
+                "active": true,
+                "changed": false,
+                "epoch": 1,
+                "fingerprint": "d4e59b0f34d3",
+                "id": 9,
+                "label": "K9",
+                "member": "C2"
+              },
+              {
+                "active": true,
+                "changed": false,
+                "epoch": 1,
+                "fingerprint": "46796a68d2f9",
+                "id": 10,
+                "label": "K10",
+                "member": "C3"
+              },
+              {
+                "active": true,
+                "changed": false,
+                "epoch": 1,
+                "fingerprint": "0b878be7fb82",
+                "id": 11,
+                "label": "K11",
+                "member": "C4"
+              },
+              {
+                "active": true,
+                "changed": false,
+                "epoch": 1,
+                "fingerprint": "1373e2633b49",
+                "id": 12,
+                "label": "K12",
+                "member": "C5"
+              },
+              {
+                "active": true,
+                "changed": false,
+                "epoch": 1,
+                "fingerprint": "e7c07dd5a27c",
+                "id": 13,
+                "label": "K13",
+                "member": "C6"
+              },
+              {
+                "active": true,
+                "changed": false,
+                "epoch": 1,
+                "fingerprint": "1c0cbe86ae90",
+                "id": 14,
+                "label": "K14",
+                "member": "C7"
+              },
+              {
+                "active": false,
+                "changed": false,
+                "epoch": 1,
+                "fingerprint": "5f03eaf15658",
+                "id": 15,
+                "label": "K15",
+                "member": "C8"
+              }
+            ]
+          },
+          "id": "KEY_SERVER",
+          "label": "KEY_SERVER",
+          "online": true
+        },
+        {
+          "detail": {
+            "key_count": 4,
+            "keys": [
+              {
+                "epoch": 1,
+                "fingerprint": "ecdb7525f559",
+                "node_id": 1
+              },
+              {
+                "epoch": 1,
+                "fingerprint": "b3bad33b41cc",
+                "node_id": 2
+              },
+              {
+                "epoch": 1,
+                "fingerprint": "558d91ef8970",
+                "node_id": 4
+              },
+              {
+                "epoch": 1,
+                "fingerprint": "a3bf50bfdd4c",
+                "node_id": 8
+              }
+            ],
+            "leaf_id": 8,
+            "member_active": true,
+            "received": [
+              {
+                "decrypted": true,
+                "message": "Xin chào nhóm!",
+                "message_id": 1,
+                "root_epoch": 1,
+                "sender": "C1"
+              }
+            ],
+            "rejected": 0,
+            "role": "Publisher",
+            "root_epoch": 1,
+            "root_fingerprint": "ecdb7525f559"
+          },
+          "id": "C1",
+          "label": "C1",
+          "online": true
+        },
+        {
+          "detail": {
+            "key_count": 4,
+            "keys": [
+              {
+                "epoch": 1,
+                "fingerprint": "ecdb7525f559",
+                "node_id": 1
+              },
+              {
+                "epoch": 1,
+                "fingerprint": "b3bad33b41cc",
+                "node_id": 2
+              },
+              {
+                "epoch": 1,
+                "fingerprint": "558d91ef8970",
+                "node_id": 4
+              },
+              {
+                "epoch": 1,
+                "fingerprint": "d4e59b0f34d3",
+                "node_id": 9
+              }
+            ],
+            "leaf_id": 9,
+            "member_active": true,
+            "received": [
+              {
+                "decrypted": true,
+                "message": "Xin chào nhóm!",
+                "message_id": 1,
+                "root_epoch": 1,
+                "sender": "C1"
+              }
+            ],
+            "rejected": 0,
+            "role": "Subscriber",
+            "root_epoch": 1,
+            "root_fingerprint": "ecdb7525f559"
+          },
+          "id": "C2",
+          "label": "C2",
+          "online": true
+        },
+        {
+          "detail": {
+            "key_count": 4,
+            "keys": [
+              {
+                "epoch": 1,
+                "fingerprint": "ecdb7525f559",
+                "node_id": 1
+              },
+              {
+                "epoch": 1,
+                "fingerprint": "b3bad33b41cc",
+                "node_id": 2
+              },
+              {
+                "epoch": 1,
+                "fingerprint": "2195d8fb1935",
+                "node_id": 5
+              },
+              {
+                "epoch": 1,
+                "fingerprint": "46796a68d2f9",
+                "node_id": 10
+              }
+            ],
+            "leaf_id": 10,
+            "member_active": true,
+            "received": [
+              {
+                "decrypted": true,
+                "message": "Xin chào nhóm!",
+                "message_id": 1,
+                "root_epoch": 1,
+                "sender": "C1"
+              }
+            ],
+            "rejected": 0,
+            "role": "Subscriber",
+            "root_epoch": 1,
+            "root_fingerprint": "ecdb7525f559"
+          },
+          "id": "C3",
+          "label": "C3",
+          "online": true
+        },
+        {
+          "detail": {
+            "key_count": 4,
+            "keys": [
+              {
+                "epoch": 1,
+                "fingerprint": "ecdb7525f559",
+                "node_id": 1
+              },
+              {
+                "epoch": 1,
+                "fingerprint": "b3bad33b41cc",
+                "node_id": 2
+              },
+              {
+                "epoch": 1,
+                "fingerprint": "2195d8fb1935",
+                "node_id": 5
+              },
+              {
+                "epoch": 1,
+                "fingerprint": "0b878be7fb82",
+                "node_id": 11
+              }
+            ],
+            "leaf_id": 11,
+            "member_active": true,
+            "received": [
+              {
+                "decrypted": true,
+                "message": "Xin chào nhóm!",
+                "message_id": 1,
+                "root_epoch": 1,
+                "sender": "C1"
+              }
+            ],
+            "rejected": 0,
+            "role": "Subscriber",
+            "root_epoch": 1,
+            "root_fingerprint": "ecdb7525f559"
+          },
+          "id": "C4",
+          "label": "C4",
+          "online": true
+        },
+        {
+          "detail": {
+            "key_count": 4,
+            "keys": [
+              {
+                "epoch": 1,
+                "fingerprint": "ecdb7525f559",
+                "node_id": 1
+              },
+              {
+                "epoch": 1,
+                "fingerprint": "354ad30c7e35",
+                "node_id": 3
+              },
+              {
+                "epoch": 1,
+                "fingerprint": "54620d622b0b",
+                "node_id": 6
+              },
+              {
+                "epoch": 1,
+                "fingerprint": "1373e2633b49",
+                "node_id": 12
+              }
+            ],
+            "leaf_id": 12,
+            "member_active": true,
+            "received": [
+              {
+                "decrypted": true,
+                "message": "Xin chào nhóm!",
+                "message_id": 1,
+                "root_epoch": 1,
+                "sender": "C1"
+              }
+            ],
+            "rejected": 0,
+            "role": "Subscriber",
+            "root_epoch": 1,
+            "root_fingerprint": "ecdb7525f559"
+          },
+          "id": "C5",
+          "label": "C5",
+          "online": true
+        },
+        {
+          "detail": {
+            "key_count": 4,
+            "keys": [
+              {
+                "epoch": 1,
+                "fingerprint": "ecdb7525f559",
+                "node_id": 1
+              },
+              {
+                "epoch": 1,
+                "fingerprint": "354ad30c7e35",
+                "node_id": 3
+              },
+              {
+                "epoch": 1,
+                "fingerprint": "54620d622b0b",
+                "node_id": 6
+              },
+              {
+                "epoch": 1,
+                "fingerprint": "e7c07dd5a27c",
+                "node_id": 13
+              }
+            ],
+            "leaf_id": 13,
+            "member_active": true,
+            "received": [
+              {
+                "decrypted": true,
+                "message": "Xin chào nhóm!",
+                "message_id": 1,
+                "root_epoch": 1,
+                "sender": "C1"
+              }
+            ],
+            "rejected": 0,
+            "role": "Subscriber",
+            "root_epoch": 1,
+            "root_fingerprint": "ecdb7525f559"
+          },
+          "id": "C6",
+          "label": "C6",
+          "online": true
+        },
+        {
+          "detail": {
+            "key_count": 4,
+            "keys": [
+              {
+                "epoch": 1,
+                "fingerprint": "ecdb7525f559",
+                "node_id": 1
+              },
+              {
+                "epoch": 1,
+                "fingerprint": "354ad30c7e35",
+                "node_id": 3
+              },
+              {
+                "epoch": 1,
+                "fingerprint": "13ec7607f16e",
+                "node_id": 7
+              },
+              {
+                "epoch": 1,
+                "fingerprint": "1c0cbe86ae90",
+                "node_id": 14
+              }
+            ],
+            "leaf_id": 14,
+            "member_active": true,
+            "received": [
+              {
+                "decrypted": true,
+                "message": "Xin chào nhóm!",
+                "message_id": 1,
+                "root_epoch": 1,
+                "sender": "C1"
+              }
+            ],
+            "rejected": 0,
+            "role": "Subscriber",
+            "root_epoch": 1,
+            "root_fingerprint": "ecdb7525f559"
+          },
+          "id": "C7",
+          "label": "C7",
+          "online": true
+        },
+        {
+          "detail": {
+            "key_count": 0,
+            "keys": [],
+            "leaf_id": 15,
+            "member_active": false,
+            "received": [],
+            "rejected": 1,
+            "role": "Subscriber",
+            "root_epoch": null,
+            "root_fingerprint": null
+          },
+          "id": "C8",
+          "label": "C8",
+          "online": true
+        }
+      ],
+      "result": {
+        "allowed": {
+          "action": "PUBLISH",
+          "allowed": true,
+          "checks": {
+            "action": true,
+            "subject_role": true,
+            "time": true
+          },
+          "rule": "Role == Publisher AND Action == PUBLISH AND 08:00 <= Time <= 18:00",
+          "simulation_time": "10:00",
+          "subject": "C1",
+          "subject_role": "Publisher"
+        },
+        "message": "ABAC đã kiểm tra Subject, Action, Time; chỉ Publisher + PUBLISH + đúng giờ được gửi.",
+        "outside_time": {
+          "action": "PUBLISH",
+          "allowed": false,
+          "checks": {
+            "action": true,
+            "subject_role": true,
+            "time": false
+          },
+          "rule": "Role == Publisher AND Action == PUBLISH AND 08:00 <= Time <= 18:00",
+          "simulation_time": "19:00",
+          "subject": "C1",
+          "subject_role": "Publisher"
+        },
+        "wrong_action": {
+          "action": "READ",
+          "allowed": false,
+          "checks": {
+            "action": false,
+            "subject_role": true,
+            "time": true
+          },
+          "rule": "Role == Publisher AND Action == PUBLISH AND 08:00 <= Time <= 18:00",
+          "simulation_time": "10:00",
+          "subject": "C1",
+          "subject_role": "Publisher"
+        },
+        "wrong_role": {
+          "action": "PUBLISH",
+          "allowed": false,
+          "checks": {
+            "action": true,
+            "subject_role": false,
+            "time": true
+          },
+          "rule": "Role == Publisher AND Action == PUBLISH AND 08:00 <= Time <= 18:00",
+          "simulation_time": "10:00",
+          "subject": "C2",
+          "subject_role": "Subscriber"
+        }
+      },
+      "tree": [
+        {
+          "active": true,
+          "changed": false,
+          "epoch": 1,
+          "fingerprint": "ecdb7525f559",
+          "id": 1,
+          "label": "K_root",
+          "member": null
+        },
+        {
+          "active": true,
+          "changed": false,
+          "epoch": 1,
+          "fingerprint": "b3bad33b41cc",
+          "id": 2,
+          "label": "K2",
+          "member": null
+        },
+        {
+          "active": true,
+          "changed": false,
+          "epoch": 1,
+          "fingerprint": "354ad30c7e35",
+          "id": 3,
+          "label": "K3",
+          "member": null
+        },
+        {
+          "active": true,
+          "changed": false,
+          "epoch": 1,
+          "fingerprint": "558d91ef8970",
+          "id": 4,
+          "label": "K4",
+          "member": null
+        },
+        {
+          "active": true,
+          "changed": false,
+          "epoch": 1,
+          "fingerprint": "2195d8fb1935",
+          "id": 5,
+          "label": "K5",
+          "member": null
+        },
+        {
+          "active": true,
+          "changed": false,
+          "epoch": 1,
+          "fingerprint": "54620d622b0b",
+          "id": 6,
+          "label": "K6",
+          "member": null
+        },
+        {
+          "active": true,
+          "changed": false,
+          "epoch": 1,
+          "fingerprint": "13ec7607f16e",
+          "id": 7,
+          "label": "K7",
+          "member": null
+        },
+        {
+          "active": true,
+          "changed": false,
+          "epoch": 1,
+          "fingerprint": "a3bf50bfdd4c",
+          "id": 8,
+          "label": "K8",
+          "member": "C1"
+        },
+        {
+          "active": true,
+          "changed": false,
+          "epoch": 1,
+          "fingerprint": "d4e59b0f34d3",
+          "id": 9,
+          "label": "K9",
+          "member": "C2"
+        },
+        {
+          "active": true,
+          "changed": false,
+          "epoch": 1,
+          "fingerprint": "46796a68d2f9",
+          "id": 10,
+          "label": "K10",
+          "member": "C3"
+        },
+        {
+          "active": true,
+          "changed": false,
+          "epoch": 1,
+          "fingerprint": "0b878be7fb82",
+          "id": 11,
+          "label": "K11",
+          "member": "C4"
+        },
+        {
+          "active": true,
+          "changed": false,
+          "epoch": 1,
+          "fingerprint": "1373e2633b49",
+          "id": 12,
+          "label": "K12",
+          "member": "C5"
+        },
+        {
+          "active": true,
+          "changed": false,
+          "epoch": 1,
+          "fingerprint": "e7c07dd5a27c",
+          "id": 13,
+          "label": "K13",
+          "member": "C6"
+        },
+        {
+          "active": true,
+          "changed": false,
+          "epoch": 1,
+          "fingerprint": "1c0cbe86ae90",
+          "id": 14,
+          "label": "K14",
+          "member": "C7"
+        },
+        {
+          "active": false,
+          "changed": false,
+          "epoch": 1,
+          "fingerprint": "5f03eaf15658",
+          "id": 15,
+          "label": "K15",
+          "member": "C8"
+        }
+      ]
+    }
+  }
+}

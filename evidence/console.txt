@@ -1,0 +1,150 @@
+[KEY_SERVER] START: Socket server sẵn sàng
+[C1] START: Socket server sẵn sàng
+[C2] START: Socket server sẵn sàng
+[C3] START: Socket server sẵn sàng
+[C4] START: Socket server sẵn sàng
+[C5] START: Socket server sẵn sàng
+[C6] START: Socket server sẵn sàng
+[C7] START: Socket server sẵn sàng
+[C8] START: Socket server sẵn sàng
+[C1] PROVISION: Cấp khóa ban đầu qua kênh enrollment local: 4 khóa
+[C2] PROVISION: Cấp khóa ban đầu qua kênh enrollment local: 4 khóa
+[C3] PROVISION: Cấp khóa ban đầu qua kênh enrollment local: 4 khóa
+[C4] PROVISION: Cấp khóa ban đầu qua kênh enrollment local: 4 khóa
+[C5] PROVISION: Cấp khóa ban đầu qua kênh enrollment local: 4 khóa
+[C6] PROVISION: Cấp khóa ban đầu qua kênh enrollment local: 4 khóa
+[C7] PROVISION: Cấp khóa ban đầu qua kênh enrollment local: 4 khóa
+[C8] PROVISION: Cấp khóa ban đầu qua kênh enrollment local: 0 khóa
+[KEY_SERVER] INIT: LKH: capacity N=8, h=3; C1–C7 trong nhóm, C8 chờ Join
+[KEY_SERVER] ABAC_ALLOW: C1 Role=Publisher, Action=PUBLISH, Time=10:00: ALLOW
+[C1] DECRYPT_OK: M1: Tin trước khi C8 gia nhập
+[C2] DECRYPT_OK: M1: Tin trước khi C8 gia nhập
+[C3] DECRYPT_OK: M1: Tin trước khi C8 gia nhập
+[C4] DECRYPT_OK: M1: Tin trước khi C8 gia nhập
+[C5] DECRYPT_OK: M1: Tin trước khi C8 gia nhập
+[C6] DECRYPT_OK: M1: Tin trước khi C8 gia nhập
+[C7] DECRYPT_OK: M1: Tin trước khi C8 gia nhập
+[C8] GCM_REJECT: Không giải mã được M1: thiếu/sai root key hoặc gói bị sửa
+[KEY_SERVER] MULTICAST: M1: một ciphertext AES-256-GCM, root epoch=1
+[C8] PROVISION: Cấp khóa ban đầu qua kênh enrollment local: 1 khóa
+[KEY_SERVER] REKEY_BLOCK: JOIN: target K7 được bọc dưới K7 epoch 1
+[KEY_SERVER] REKEY_BLOCK: JOIN: target K3 được bọc dưới K3 epoch 1
+[KEY_SERVER] REKEY_BLOCK: JOIN: target K1 được bọc dưới K1 epoch 1
+[KEY_SERVER] REKEY_BLOCK: JOIN_BOOTSTRAP: target K15 được bọc dưới K15 epoch 2
+[C1] REKEY_APPLIED: Giải mã các KEK mới [1]; root epoch=2
+[C2] REKEY_APPLIED: Giải mã các KEK mới [1]; root epoch=2
+[C3] REKEY_APPLIED: Giải mã các KEK mới [1]; root epoch=2
+[C4] REKEY_APPLIED: Giải mã các KEK mới [1]; root epoch=2
+[C5] REKEY_APPLIED: Giải mã các KEK mới [3, 1]; root epoch=2
+[C6] REKEY_APPLIED: Giải mã các KEK mới [3, 1]; root epoch=2
+[C7] REKEY_APPLIED: Giải mã các KEK mới [7, 3, 1]; root epoch=2
+[C8] REKEY_APPLIED: Giải mã các KEK mới [1, 3, 7]; root epoch=2
+[KEY_SERVER] JOIN_REKEY: C8: 3 rekey blocks + 1 bootstrap; root epoch=2
+[C8] GCM_REJECT: Không giải mã được M1: thiếu/sai root key hoặc gói bị sửa
+[KEY_SERVER] ABAC_ALLOW: C1 Role=Publisher, Action=PUBLISH, Time=10:00: ALLOW
+[C1] DECRYPT_OK: M2: Tin mới sau khi C8 gia nhập
+[C2] DECRYPT_OK: M2: Tin mới sau khi C8 gia nhập
+[C3] DECRYPT_OK: M2: Tin mới sau khi C8 gia nhập
+[C4] DECRYPT_OK: M2: Tin mới sau khi C8 gia nhập
+[C5] DECRYPT_OK: M2: Tin mới sau khi C8 gia nhập
+[C6] DECRYPT_OK: M2: Tin mới sau khi C8 gia nhập
+[C7] DECRYPT_OK: M2: Tin mới sau khi C8 gia nhập
+[C8] DECRYPT_OK: M2: Tin mới sau khi C8 gia nhập
+[KEY_SERVER] MULTICAST: M2: một ciphertext AES-256-GCM, root epoch=2
+[KEY_SERVER] START: Socket server sẵn sàng
+[C1] START: Socket server sẵn sàng
+[C2] START: Socket server sẵn sàng
+[C3] START: Socket server sẵn sàng
+[C4] START: Socket server sẵn sàng
+[C5] START: Socket server sẵn sàng
+[C6] START: Socket server sẵn sàng
+[C7] START: Socket server sẵn sàng
+[C8] START: Socket server sẵn sàng
+[C1] PROVISION: Cấp khóa ban đầu qua kênh enrollment local: 4 khóa
+[C2] PROVISION: Cấp khóa ban đầu qua kênh enrollment local: 4 khóa
+[C3] PROVISION: Cấp khóa ban đầu qua kênh enrollment local: 4 khóa
+[C4] PROVISION: Cấp khóa ban đầu qua kênh enrollment local: 4 khóa
+[C5] PROVISION: Cấp khóa ban đầu qua kênh enrollment local: 4 khóa
+[C6] PROVISION: Cấp khóa ban đầu qua kênh enrollment local: 4 khóa
+[C7] PROVISION: Cấp khóa ban đầu qua kênh enrollment local: 4 khóa
+[C8] PROVISION: Cấp khóa ban đầu qua kênh enrollment local: 0 khóa
+[KEY_SERVER] INIT: LKH: capacity N=8, h=3; C1–C7 trong nhóm, C8 chờ Join
+[C8] PROVISION: Cấp khóa ban đầu qua kênh enrollment local: 1 khóa
+[KEY_SERVER] REKEY_BLOCK: JOIN: target K7 được bọc dưới K7 epoch 1
+[KEY_SERVER] REKEY_BLOCK: JOIN: target K3 được bọc dưới K3 epoch 1
+[KEY_SERVER] REKEY_BLOCK: JOIN: target K1 được bọc dưới K1 epoch 1
+[KEY_SERVER] REKEY_BLOCK: JOIN_BOOTSTRAP: target K15 được bọc dưới K15 epoch 2
+[C1] REKEY_APPLIED: Giải mã các KEK mới [1]; root epoch=2
+[C2] REKEY_APPLIED: Giải mã các KEK mới [1]; root epoch=2
+[C3] REKEY_APPLIED: Giải mã các KEK mới [1]; root epoch=2
+[C4] REKEY_APPLIED: Giải mã các KEK mới [1]; root epoch=2
+[C5] REKEY_APPLIED: Giải mã các KEK mới [3, 1]; root epoch=2
+[C6] REKEY_APPLIED: Giải mã các KEK mới [3, 1]; root epoch=2
+[C7] REKEY_APPLIED: Giải mã các KEK mới [7, 3, 1]; root epoch=2
+[C8] REKEY_APPLIED: Giải mã các KEK mới [1, 3, 7]; root epoch=2
+[KEY_SERVER] JOIN_REKEY: C8: 3 rekey blocks + 1 bootstrap; root epoch=2
+[KEY_SERVER] ABAC_ALLOW: C1 Role=Publisher, Action=PUBLISH, Time=10:00: ALLOW
+[C1] DECRYPT_OK: M1: Tin trước khi C7 rời nhóm
+[C2] DECRYPT_OK: M1: Tin trước khi C7 rời nhóm
+[C3] DECRYPT_OK: M1: Tin trước khi C7 rời nhóm
+[C4] DECRYPT_OK: M1: Tin trước khi C7 rời nhóm
+[C5] DECRYPT_OK: M1: Tin trước khi C7 rời nhóm
+[C6] DECRYPT_OK: M1: Tin trước khi C7 rời nhóm
+[C7] DECRYPT_OK: M1: Tin trước khi C7 rời nhóm
+[C8] DECRYPT_OK: M1: Tin trước khi C7 rời nhóm
+[KEY_SERVER] MULTICAST: M1: một ciphertext AES-256-GCM, root epoch=2
+[C7] LEFT: Rời nhóm; cố tình giữ khóa cũ để kiểm tra bảo mật
+[KEY_SERVER] REKEY_BLOCK: LEAVE: target K7 được bọc dưới K15 epoch 2
+[KEY_SERVER] REKEY_BLOCK: LEAVE: target K3 được bọc dưới K6 epoch 1
+[KEY_SERVER] REKEY_BLOCK: LEAVE: target K3 được bọc dưới K7 epoch 3
+[KEY_SERVER] REKEY_BLOCK: LEAVE: target K1 được bọc dưới K2 epoch 1
+[KEY_SERVER] REKEY_BLOCK: LEAVE: target K1 được bọc dưới K3 epoch 3
+[C1] REKEY_APPLIED: Giải mã các KEK mới [1]; root epoch=3
+[C2] REKEY_APPLIED: Giải mã các KEK mới [1]; root epoch=3
+[C3] REKEY_APPLIED: Giải mã các KEK mới [1]; root epoch=3
+[C4] REKEY_APPLIED: Giải mã các KEK mới [1]; root epoch=3
+[C5] REKEY_APPLIED: Giải mã các KEK mới [3, 1]; root epoch=3
+[C6] REKEY_APPLIED: Giải mã các KEK mới [3, 1]; root epoch=3
+[C8] REKEY_APPLIED: Giải mã các KEK mới [7, 3, 1]; root epoch=3
+[KEY_SERVER] LEAVE_REKEY: C7: 5 rekey blocks + 0 bootstrap; root epoch=3
+[KEY_SERVER] ABAC_ALLOW: C1 Role=Publisher, Action=PUBLISH, Time=10:00: ALLOW
+[C1] DECRYPT_OK: M2: Tin mới sau khi C7 rời nhóm
+[C2] DECRYPT_OK: M2: Tin mới sau khi C7 rời nhóm
+[C3] DECRYPT_OK: M2: Tin mới sau khi C7 rời nhóm
+[C4] DECRYPT_OK: M2: Tin mới sau khi C7 rời nhóm
+[C5] DECRYPT_OK: M2: Tin mới sau khi C7 rời nhóm
+[C6] DECRYPT_OK: M2: Tin mới sau khi C7 rời nhóm
+[C7] GCM_REJECT: Không giải mã được M2: thiếu/sai root key hoặc gói bị sửa
+[C8] DECRYPT_OK: M2: Tin mới sau khi C7 rời nhóm
+[KEY_SERVER] MULTICAST: M2: một ciphertext AES-256-GCM, root epoch=3
+[KEY_SERVER] START: Socket server sẵn sàng
+[C1] START: Socket server sẵn sàng
+[C2] START: Socket server sẵn sàng
+[C3] START: Socket server sẵn sàng
+[C4] START: Socket server sẵn sàng
+[C5] START: Socket server sẵn sàng
+[C6] START: Socket server sẵn sàng
+[C7] START: Socket server sẵn sàng
+[C8] START: Socket server sẵn sàng
+[C1] PROVISION: Cấp khóa ban đầu qua kênh enrollment local: 4 khóa
+[C2] PROVISION: Cấp khóa ban đầu qua kênh enrollment local: 4 khóa
+[C3] PROVISION: Cấp khóa ban đầu qua kênh enrollment local: 4 khóa
+[C4] PROVISION: Cấp khóa ban đầu qua kênh enrollment local: 4 khóa
+[C5] PROVISION: Cấp khóa ban đầu qua kênh enrollment local: 4 khóa
+[C6] PROVISION: Cấp khóa ban đầu qua kênh enrollment local: 4 khóa
+[C7] PROVISION: Cấp khóa ban đầu qua kênh enrollment local: 4 khóa
+[C8] PROVISION: Cấp khóa ban đầu qua kênh enrollment local: 0 khóa
+[KEY_SERVER] INIT: LKH: capacity N=8, h=3; C1–C7 trong nhóm, C8 chờ Join
+[KEY_SERVER] ABAC_DENY: C2 Role=Subscriber, Action=PUBLISH, Time=10:00: DENY
+[KEY_SERVER] ABAC_DENY: C1 Role=Publisher, Action=PUBLISH, Time=19:00: DENY
+[KEY_SERVER] ABAC_DENY: C1 Role=Publisher, Action=READ, Time=10:00: DENY
+[KEY_SERVER] ABAC_ALLOW: C1 Role=Publisher, Action=PUBLISH, Time=10:00: ALLOW
+[C1] DECRYPT_OK: M1: Xin chào nhóm!
+[C2] DECRYPT_OK: M1: Xin chào nhóm!
+[C3] DECRYPT_OK: M1: Xin chào nhóm!
+[C4] DECRYPT_OK: M1: Xin chào nhóm!
+[C5] DECRYPT_OK: M1: Xin chào nhóm!
+[C6] DECRYPT_OK: M1: Xin chào nhóm!
+[C7] DECRYPT_OK: M1: Xin chào nhóm!
+[C8] GCM_REJECT: Không giải mã được M1: thiếu/sai root key hoặc gói bị sửa
+[KEY_SERVER] MULTICAST: M1: một ciphertext AES-256-GCM, root epoch=1
